@@ -1,0 +1,36 @@
+snapshot ../results/02-12-2026_11-38-59_experiment_robot_0/02-12-2026_12-06-03/: 90 real closures, 2 robots
+sc=random k=10 t=0 stock=75.3 stock_fk=6 old=19.6 old_fk=0 old_rd=16 sym=19.6 sym_fk=0 sym_rd=1
+sc=random k=10 t=1 stock=63.2 stock_fk=7 old=19.6 old_fk=0 old_rd=18 sym=19.6 sym_fk=0 sym_rd=1
+sc=random k=10 t=2 stock=90.3 stock_fk=8 old=19.9 old_fk=0 old_rd=19 sym=19.6 sym_fk=0 sym_rd=1
+sc=random k=30 t=0 stock=92.1 stock_fk=28 old=19.6 old_fk=0 old_rd=17 sym=19.6 sym_fk=0 sym_rd=1
+sc=random k=30 t=1 stock=99.2 stock_fk=28 old=19.6 old_fk=1 old_rd=16 sym=19.6 sym_fk=1 sym_rd=1
+sc=random k=30 t=2 stock=90.7 stock_fk=26 old=19.6 old_fk=0 old_rd=18 sym=19.9 sym_fk=2 sym_rd=2
+sc=agree k=10 t=0 stock=19.6 stock_fk=0 old=18.7 old_fk=1 old_rd=19 sym=21.9 sym_fk=4 sym_rd=1
+sc=agree k=10 t=1 stock=19.6 stock_fk=0 old=19.6 old_fk=0 old_rd=18 sym=19.6 sym_fk=3 sym_rd=1
+sc=agree k=10 t=2 stock=19.6 stock_fk=0 old=19.6 old_fk=1 old_rd=16 sym=19.6 sym_fk=4 sym_rd=1
+sc=agree k=30 t=0 stock=19.6 stock_fk=0 old=19.6 old_fk=5 old_rd=21 sym=19.6 sym_fk=20 sym_rd=3
+sc=agree k=30 t=1 stock=19.7 stock_fk=7 old=19.6 old_fk=3 old_rd=16 sym=19.6 sym_fk=10 sym_rd=1
+sc=agree k=30 t=2 stock=19.6 stock_fk=0 old=19.6 old_fk=4 old_rd=17 sym=19.6 sym_fk=11 sym_rd=2
+sc=near k=10 t=0 stock=20.1 stock_fk=7 old=19.6 old_fk=3 old_rd=15 sym=19.6 sym_fk=4 sym_rd=1
+sc=near k=10 t=1 stock=103.9 stock_fk=4 old=19.7 old_fk=4 old_rd=19 sym=20.3 sym_fk=8 sym_rd=3
+sc=near k=10 t=2 stock=20.0 stock_fk=7 old=19.7 old_fk=5 old_rd=15 sym=18.8 sym_fk=7 sym_rd=1
+sc=near k=30 t=0 stock=27.1 stock_fk=25 old=19.9 old_fk=13 old_rd=16 sym=19.9 sym_fk=17 sym_rd=1
+sc=near k=30 t=1 stock=791.3 stock_fk=16 old=20.2 old_fk=14 old_rd=18 sym=21.1 sym_fk=19 sym_rd=1
+sc=near k=30 t=2 stock=21.2 stock_fk=18 old=20.1 old_fk=9 old_rd=19 sym=19.9 sym_fk=15 sym_rd=1
+sc=nearfix k=10 t=0 stock=19.7 stock_fk=5 old=19.8 old_fk=8 old_rd=17 sym=19.7 sym_fk=8 sym_rd=1
+sc=nearfix k=10 t=1 stock=19.8 stock_fk=8 old=19.8 old_fk=8 old_rd=17 sym=19.8 sym_fk=10 sym_rd=1
+sc=nearfix k=10 t=2 stock=20.1 stock_fk=6 old=19.9 old_fk=7 old_rd=17 sym=19.8 sym_fk=9 sym_rd=1
+sc=nearfix k=30 t=0 stock=112.6 stock_fk=22 old=20.0 old_fk=16 old_rd=16 sym=20.1 sym_fk=18 sym_rd=1
+sc=nearfix k=30 t=1 stock=20.7 stock_fk=22 old=20.7 old_fk=17 old_rd=18 sym=20.4 sym_fk=18 sym_rd=1
+sc=nearfix k=30 t=2 stock=22.6 stock_fk=25 old=20.1 old_fk=5 old_rd=18 sym=19.7 sym_fk=5 sym_rd=1
+
+MEDIAN ATE (m) per scenario/k   [fakes kept / real dropped, medians]
+scenario   k   stock   old    sym   | stock_fk old_fk sym_fk | old_rd sym_rd
+random     10   75.3   19.6   19.6  |      7      0      0 |    18     1
+random     30   92.1   19.6   19.6  |     28      0      1 |    17     1
+agree      10   19.6   19.6   19.6  |      0      1      4 |    18     1
+agree      30   19.6   19.6   19.6  |      0      4     11 |    17     2
+near       10   20.1   19.7   19.6  |      7      4      7 |    15     1
+near       30   27.1   20.1   19.9  |     18     13     17 |    18     1
+nearfix    10   19.8   19.8   19.8  |      6      8      9 |    17     1
+nearfix    30   22.6   20.1   20.1  |     22     16     18 |    18     1

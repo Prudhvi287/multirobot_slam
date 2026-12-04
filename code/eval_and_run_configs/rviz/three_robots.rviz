@@ -1,0 +1,213 @@
+Panels:
+- Class: rviz_common/Displays
+  Name: Displays
+  Property Tree Widget:
+    Splitter Ratio: 0.5
+- Class: rviz_common/Views
+  Name: Views
+  Splitter Ratio: 0.5
+Visualization Manager:
+  Class: ''
+  Enabled: true
+  Name: root
+  Value: true
+  Displays:
+  - Class: rviz_default_plugins/Grid
+    Name: Grid
+    Enabled: true
+    Value: true
+    Alpha: 0.4
+    Cell Size: 50
+    Plane Cell Count: 20
+    Normal Cell Count: 0
+    Color: 120; 120; 130
+    Plane: XY
+    Line Style:
+      Line Width: 0.03
+      Value: Lines
+    Offset:
+      X: 0
+      Y: 0
+      Z: 0
+    Reference Frame: <Fixed Frame>
+  - Class: rviz_default_plugins/Path
+    Name: r0 trajectory
+    Enabled: true
+    Value: true
+    Alpha: 1
+    Buffer Length: 1
+    Color: 255; 70; 70
+    Line Style: Billboards
+    Line Width: 3.0
+    Pose Style: None
+    Offset:
+      X: 0
+      Y: 0
+      Z: 0
+    Topic:
+      Depth: 5
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /viz/r0/path
+  - Class: rviz_default_plugins/PointCloud2
+    Name: r0 lidar
+    Enabled: true
+    Value: true
+    Alpha: 1
+    Color: 127; 35; 35
+    Color Transformer: FlatColor
+    Position Transformer: XYZ
+    Style: Points
+    Size (Pixels): 2
+    Size (m): 0.05
+    Decay Time: 8.0
+    Selectable: true
+    Use Fixed Frame: true
+    Use rainbow: false
+    Topic:
+      Depth: 5
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /viz/r0/cloud
+  - Class: rviz_default_plugins/Marker
+    Name: r0 position
+    Enabled: true
+    Value: true
+    Namespaces: {}
+    Topic:
+      Depth: 5
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /viz/r0/pos
+  - Class: rviz_default_plugins/Path
+    Name: r1 trajectory
+    Enabled: true
+    Value: true
+    Alpha: 1
+    Buffer Length: 1
+    Color: 60; 220; 90
+    Line Style: Billboards
+    Line Width: 3.0
+    Pose Style: None
+    Offset:
+      X: 0
+      Y: 0
+      Z: 0
+    Topic:
+      Depth: 5
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /viz/r1/path
+  - Class: rviz_default_plugins/PointCloud2
+    Name: r1 lidar
+    Enabled: true
+    Value: true
+    Alpha: 1
+    Color: 30; 110; 45
+    Color Transformer: FlatColor
+    Position Transformer: XYZ
+    Style: Points
+    Size (Pixels): 2
+    Size (m): 0.05
+    Decay Time: 8.0
+    Selectable: true
+    Use Fixed Frame: true
+    Use rainbow: false
+    Topic:
+      Depth: 5
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /viz/r1/cloud
+  - Class: rviz_default_plugins/Marker
+    Name: r1 position
+    Enabled: true
+    Value: true
+    Namespaces: {}
+    Topic:
+      Depth: 5
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /viz/r1/pos
+  - Class: rviz_default_plugins/Path
+    Name: r2 trajectory
+    Enabled: true
+    Value: true
+    Alpha: 1
+    Buffer Length: 1
+    Color: 80; 150; 255
+    Line Style: Billboards
+    Line Width: 3.0
+    Pose Style: None
+    Offset:
+      X: 0
+      Y: 0
+      Z: 0
+    Topic:
+      Depth: 5
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /viz/r2/path
+  - Class: rviz_default_plugins/PointCloud2
+    Name: r2 lidar
+    Enabled: true
+    Value: true
+    Alpha: 1
+    Color: 40; 75; 127
+    Color Transformer: FlatColor
+    Position Transformer: XYZ
+    Style: Points
+    Size (Pixels): 2
+    Size (m): 0.05
+    Decay Time: 8.0
+    Selectable: true
+    Use Fixed Frame: true
+    Use rainbow: false
+    Topic:
+      Depth: 5
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /viz/r2/cloud
+  - Class: rviz_default_plugins/Marker
+    Name: r2 position
+    Enabled: true
+    Value: true
+    Namespaces: {}
+    Topic:
+      Depth: 5
+      Durability Policy: Volatile
+      History Policy: Keep Last
+      Reliability Policy: Reliable
+      Value: /viz/r2/pos
+  Global Options:
+    Background Color: 30; 30; 34
+    Fixed Frame: viz_world
+    Frame Rate: 30
+  Tools:
+  - Class: rviz_default_plugins/MoveCamera
+  - Class: rviz_default_plugins/Select
+  - Class: rviz_default_plugins/FocusCamera
+  - Class: rviz_default_plugins/Measure
+  Transformation:
+    Current:
+      Class: rviz_default_plugins/TF
+  Views:
+    Current:
+      Class: rviz_default_plugins/TopDownOrtho
+      Name: Current View
+      Near Clip Distance: 0.01
+      Scale: 2
+      Target Frame: <Fixed Frame>
+      Value: TopDownOrtho (rviz_default_plugins)
+      X: 0
+      Y: 0
+Window Geometry:
+  Height: 1000
+  Width: 1600

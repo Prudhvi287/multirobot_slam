@@ -1,0 +1,29 @@
+{
+ "backend": "cslam TEASER++ (stock)",
+ "rows": [
+  {
+   "voxel": 0.5,
+   "payload": "float32",
+   "bytes_per_cloud": 70925.7,
+   "valid_true": 0.525,
+   "agree_with_stock": 1.0,
+   "false_accept": NaN,
+   "sec_per_registration": 0.1213923055252053,
+   "verification_MB": 12.5538489,
+   "total_MB_desc4800": 25.3794489,
+   "total_MB_desc300": 13.3554489
+  },
+  {
+   "voxel": 0.5,
+   "payload": "quantised+zlib",
+   "bytes_per_cloud": 19637.975,
+   "valid_true": 0.175,
+   "agree_with_stock": 0.2857142857142857,
+   "false_accept": NaN,
+   "sec_per_registration": 0.1151098856000317,
+   "verification_MB": 3.4759215749999997,
+   "total_MB_desc4800": 16.301521575,
+   "total_MB_desc300": 4.277521574999999
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "backend": "cslam TEASER++ (stock)",
+ "rows": [
+  {
+   "voxel": 0.5,
+   "payload": "float32",
+   "bytes_per_cloud": 70925.7,
+   "valid_true": 0.525,
+   "agree_with_stock": 1.0,
+   "false_accept": NaN,
+   "sec_per_registration": 0.12469040547493933,
+   "verification_MB": 12.5538489,
+   "total_MB_desc4800": 25.3794489,
+   "total_MB_desc300": 13.3554489
+  },
+  {
+   "voxel": 0.5,
+   "payload": "quantised+zlib",
+   "bytes_per_cloud": 16620.075,
+   "valid_true": 0.15,
+   "agree_with_stock": 0.2857142857142857,
+   "false_accept": NaN,
+   "sec_per_registration": 0.11317674107494895,
+   "verification_MB": 2.941753275,
+   "total_MB_desc4800": 15.767353275,
+   "total_MB_desc300": 3.743353275
+  },
+  {
+   "voxel": 0.5,
+   "payload": "float32 (repeat)",
+   "bytes_per_cloud": 70925.7,
+   "valid_true": 0.525,
+   "agree_with_stock": 1.0,
+   "false_accept": NaN,
+   "sec_per_registration": 0.12225713265006562,
+   "verification_MB": 12.5538489,
+   "total_MB_desc4800": 25.3794489,
+   "total_MB_desc300": 13.3554489
+  },
+  {
+   "voxel": 0.5,
+   "payload": "float32 sorted",
+   "bytes_per_cloud": 70925.7,
+   "valid_true": 0.525,
+   "agree_with_stock": 1.0,
+   "false_accept": NaN,
+   "sec_per_registration": 0.12562207007549658,
+   "verification_MB": 12.5538489,
+   "total_MB_desc4800": 25.3794489,
+   "total_MB_desc300": 13.3554489
+  },
+  {
+   "voxel": 0.5,
+   "payload": "float32 +3mm noise",
+   "bytes_per_cloud": 70925.7,
+   "valid_true": 0.4,
+   "agree_with_stock": 0.7619047619047619,
+   "false_accept": NaN,
+   "sec_per_registration": 0.12131644237470027,
+   "verification_MB": 12.5538489,
+   "total_MB_desc4800": 25.3794489,
+   "total_MB_desc300": 13.3554489
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+=== eps 5 ===
+sc=agreeT k=150 t=0 stock=98.8 sym=165.3 sym_fk=78 sym_rd=90
+sc=agreeT k=150 t=1 stock=104.6 sym=165.3 sym_fk=91 sym_rd=90
+sc=agreeT k=150 t=2 stock=104.3 sym=165.3 sym_fk=93 sym_rd=90
+sc=agreeT k=150 t=3 stock=112.4 sym=165.3 sym_fk=79 sym_rd=90
+sc=agreeT k=150 t=4 stock=107.1 sym=165.3 sym_fk=94 sym_rd=90
+sc=agreeT k=150 t=5 stock=72.8 sym=165.3 sym_fk=80 sym_rd=90
+=== eps 20 ===
+sc=agreeT k=150 t=0 stock=98.8 sym=19.6 sym_fk=0 sym_rd=1
+sc=agreeT k=150 t=1 stock=104.6 sym=165.3 sym_fk=91 sym_rd=90
+sc=agreeT k=150 t=2 stock=104.3 sym=165.3 sym_fk=93 sym_rd=90
+sc=agreeT k=150 t=3 stock=112.4 sym=19.6 sym_fk=0 sym_rd=1
+sc=agreeT k=150 t=4 stock=107.1 sym=165.3 sym_fk=94 sym_rd=90
+sc=agreeT k=150 t=5 stock=72.8 sym=19.6 sym_fk=0 sym_rd=1
+=== eps 100 ===
+sc=agreeT k=150 t=0 stock=98.8 sym=19.6 sym_fk=0 sym_rd=0
+sc=agreeT k=150 t=1 stock=104.6 sym=165.3 sym_fk=91 sym_rd=90
+sc=agreeT k=150 t=2 stock=104.3 sym=165.3 sym_fk=93 sym_rd=90
+sc=agreeT k=150 t=3 stock=112.4 sym=19.6 sym_fk=0 sym_rd=0
+sc=agreeT k=150 t=4 stock=107.1 sym=165.3 sym_fk=94 sym_rd=90
+sc=agreeT k=150 t=5 stock=72.8 sym=19.6 sym_fk=0 sym_rd=0

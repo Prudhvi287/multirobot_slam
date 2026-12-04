@@ -1,0 +1,21 @@
+/usr/lib/python3/dist-packages/scipy/__init__.py:146: UserWarning: A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+robots [0, 1, 2] keyframes {0: 771, 1: 793, 2: 1269}
+quantiser range 0..18.94 (99.9th percentile of non-empty cells)
+similarity self-test, max difference to sc_fast: 5.55e-17
+query rows 5666, with a true match in the bank 1220 (radius 10 m)
+rk32         ring key only        bytes/kf     80  top1 0.866  R@P.90 0.397
+single stage 32 bit        bytes/kf   4800  top1 0.914  R@P.90 0.798  R@P.99 0.774  (4 s)
+single stage 16 bit        bytes/kf   2400  top1 0.914  R@P.90 0.798  R@P.99 0.774  (7 s)
+single stage  8 bit        bytes/kf   1200  top1 0.914  R@P.90 0.798  R@P.99 0.773  (11 s)
+single stage  4 bit        bytes/kf    600  top1 0.914  R@P.90 0.802  R@P.99 0.773  (14 s)
+single stage  2 bit        bytes/kf    300  top1 0.911  R@P.90 0.810  R@P.99 0.782  (18 s)
+rk8          ring key only        bytes/kf     20  top1 0.865  R@P.90 0.405
+
+reference (32-bit single stage, 4800 B/kf): R@P>=0.90 = 0.798
+cheapest config with >= 95% of that: two_stage, rk8, 2-bit, gate 30% -> 175 B/kf (27.5x less), R@P>=0.90 = 0.778
+
+reference (32-bit single stage, 4800 B/kf): top1 = 0.914
+cheapest config with >= 95% of that: two_stage, rk8, 2-bit, gate 50% -> 239 B/kf (20.1x less), top1 = 0.875
+
+wrote bw_results/bandwidth_table.csv, bandwidth_results.json, bandwidth_curve.png

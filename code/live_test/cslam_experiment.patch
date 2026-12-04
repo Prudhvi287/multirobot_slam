@@ -1,0 +1,317 @@
+diff -ruN a/include/cslam/back_end/closure_filter.h b/include/cslam/back_end/closure_filter.h
+--- a/include/cslam/back_end/closure_filter.h	1970-01-01 00:00:00.000000000 +0000
++++ b/include/cslam/back_end/closure_filter.h	2026-12-01 21:15:12.683779824 +0000
+@@ -0,0 +1,75 @@
++#pragma once
++// EXPERIMENTAL: pairwise-consistency (PCM, as in DiSCo-SLAM) filter for inter-robot loop closures.
++// Closures between the same robot pair are compared pairwise; the kept set is the maximum clique of the
++// consistency graph. A robot pair with a single closure keeps it. Poses used are the robots' own
++// (pre-merge) odometry poses, which is what Swarm-SLAM puts in the initial values of the global graph.
++//   residual(c1, c2) = || Log( (x_a2^-1 x_a1) z1 (x_b1^-1 x_b2) z2^-1 ) ||_2   consistent if < eps
++#include <gtsam/geometry/Pose3.h>
++#include <gtsam/inference/LabeledSymbol.h>
++#include <gtsam/nonlinear/Values.h>
++#include <gtsam/slam/BetweenFactor.h>
++
++#include <map>
++#include <utility>
++#include <vector>
++
++#include "cslam/back_end/gtsam_utils.h"
++#include "cslam/back_end/max_clique.h"
++
++namespace cslam
++{
++namespace closure_filter
++{
++/// keep[i] is true if inter[i] survives. Factors whose keys are missing from `est` are kept untouched.
++inline std::vector<bool> pcm_keep(
++    const std::vector<gtsam::BetweenFactor<gtsam::Pose3>> &inter,
++    const gtsam::Values &est, double eps)
++{
++  std::vector<bool> keep(inter.size(), true);
++  struct Item { size_t idx; gtsam::Key a, b; gtsam::Pose3 z; };
++  std::map<std::pair<unsigned int, unsigned int>, std::vector<Item>> groups;
++  for (size_t i = 0; i < inter.size(); i++)
++  {
++    gtsam::Key k1 = inter[i].key1(), k2 = inter[i].key2();
++    if (!est.exists(k1) || !est.exists(k2))
++      continue;
++    unsigned int r1 = ROBOT_ID(gtsam::LabeledSymbol(k1).label());
++    unsigned int r2 = ROBOT_ID(gtsam::LabeledSymbol(k2).label());
++    gtsam::Pose3 z = inter[i].measured();
++    if (r1 > r2)
++    {
++      std::swap(k1, k2);
++      std::swap(r1, r2);
++      z = z.inverse();
++    }
++    groups[{r1, r2}].push_back({i, k1, k2, z});
++  }
++  for (auto &kv : groups)
++  {
++    auto &g = kv.second;
++    if (g.size() < 2)
++      continue;
++    std::vector<std::vector<char>> adj(g.size(), std::vector<char>(g.size(), 0));
++    for (size_t i = 0; i < g.size(); i++)
++      for (size_t j = i + 1; j < g.size(); j++)
++      {
++        gtsam::Pose3 inner_a = est.at<gtsam::Pose3>(g[j].a).between(est.at<gtsam::Pose3>(g[i].a));
++        gtsam::Pose3 inner_b = est.at<gtsam::Pose3>(g[i].b).between(est.at<gtsam::Pose3>(g[j].b));
++        double r = gtsam::Pose3::Logmap(
++                       inner_a.compose(g[i].z).compose(inner_b).compose(g[j].z.inverse()))
++                       .norm();
++        if (r < eps)
++          adj[i][j] = adj[j][i] = 1;
++      }
++    std::vector<int> best = max_clique(adj);
++    std::vector<char> in_best(g.size(), 0);
++    for (int i : best)
++      in_best[i] = 1;
++    for (size_t i = 0; i < g.size(); i++)
++      if (!in_best[i])
++        keep[g[i].idx] = false;
++  }
++  return keep;
++}
++} // namespace closure_filter
++} // namespace cslam
+diff -ruN a/include/cslam/back_end/decentralized_pgo.h b/include/cslam/back_end/decentralized_pgo.h
+--- a/include/cslam/back_end/decentralized_pgo.h	2026-12-01 21:15:12.682152110 +0000
++++ b/include/cslam/back_end/decentralized_pgo.h	2026-12-01 21:15:12.683724544 +0000
+@@ -31,6 +31,8 @@
+ #include <future>
+ #include <gtsam/slam/dataset.h>
+ #include <list>
++#include <random>
++#include <set>
+ #include <thread>
+ 
+ #include "cslam/back_end/gtsam_utils.h"
+@@ -312,6 +314,22 @@
+ 
+         bool enable_pose_timestamps_recording_;
+ 
++        // ---- EXPERIMENTAL (back-end study), all OFF by default; set through environment variables ----
++        //  CSLAM_FILTER=1          PCM consistency filter on inter-robot closures before every optimization
++        //  CSLAM_FILTER_EPS=20     PCM threshold (default 20)
++        //  CSLAM_INJECT=N          (robot 0 only) add N wrong inter-robot closures, one after each real one
++        //  CSLAM_SKIP_IDLE=1       skip an optimization when nothing changed locally, but run at least every
++        //  CSLAM_SKIP_IDLE_MAX_S=30  seconds
++        bool exp_filter_ = false, exp_skip_idle_ = false;
++        double exp_filter_eps_ = 20.0, exp_skip_idle_max_s_ = 30.0;
++        int exp_inject_remaining_ = 0, exp_injected_total_ = 0;
++        std::set<std::pair<gtsam::Key, gtsam::Key>> exp_injected_;
++        std::mt19937 exp_rng_{7};
++        size_t exp_last_vertices_ = 0, exp_last_inter_ = 0;
++        rclcpp::Time exp_last_opt_time_;
++        bool exp_has_last_ = false;
++        size_t exp_count_inter_closures() const;
++
+         std::map<std::pair<unsigned int, unsigned int>,
+                  std::vector<gtsam::BetweenFactor<gtsam::Pose3>>>
+             inter_robot_loop_closures_;
+diff -ruN a/include/cslam/back_end/max_clique.h b/include/cslam/back_end/max_clique.h
+--- a/include/cslam/back_end/max_clique.h	1970-01-01 00:00:00.000000000 +0000
++++ b/include/cslam/back_end/max_clique.h	2026-12-01 21:15:12.683772769 +0000
+@@ -0,0 +1,73 @@
++#pragma once
++// Exact maximum clique (Bron-Kerbosch with pivoting) for small dense graphs (tens of nodes).
++// Pure C++ (no ROS / GTSAM); used by the optional closure filter (closure_filter.h).
++#include <algorithm>
++#include <vector>
++
++namespace cslam
++{
++namespace closure_filter
++{
++inline void bron_kerbosch(std::vector<int> &R, std::vector<int> P, std::vector<int> X,
++                          const std::vector<std::vector<char>> &adj,
++                          std::vector<int> &best)
++{
++  if (P.empty() && X.empty())
++  {
++    if (R.size() > best.size())
++      best = R;
++    return;
++  }
++  if (R.size() + P.size() <= best.size())
++    return; // cannot beat the best clique found so far
++  // pivot: node of P u X with most neighbours in P
++  int pivot = -1;
++  size_t best_deg = 0;
++  bool first = true;
++  std::vector<int> PX = P;
++  PX.insert(PX.end(), X.begin(), X.end());
++  for (int u : PX)
++  {
++    size_t deg = 0;
++    for (int v : P)
++      if (adj[u][v])
++        deg++;
++    if (first || deg > best_deg)
++    {
++      pivot = u;
++      best_deg = deg;
++      first = false;
++    }
++  }
++  std::vector<int> candidates;
++  for (int v : P)
++    if (!adj[pivot][v])
++      candidates.push_back(v);
++  for (int v : candidates)
++  {
++    std::vector<int> newP, newX;
++    for (int w : P)
++      if (adj[v][w])
++        newP.push_back(w);
++    for (int w : X)
++      if (adj[v][w])
++        newX.push_back(w);
++    R.push_back(v);
++    bron_kerbosch(R, newP, newX, adj, best);
++    R.pop_back();
++    P.erase(std::remove(P.begin(), P.end(), v), P.end());
++    X.push_back(v);
++  }
++}
++
++/// Returns the node indices of one maximum clique of the graph given by the symmetric adjacency matrix.
++inline std::vector<int> max_clique(const std::vector<std::vector<char>> &adj)
++{
++  std::vector<int> R, best, P;
++  for (size_t i = 0; i < adj.size(); i++)
++    P.push_back((int)i);
++  bron_kerbosch(R, P, std::vector<int>(), adj, best);
++  return best;
++}
++} // namespace closure_filter
++} // namespace cslam
+diff -ruN a/src/back_end/decentralized_pgo.cpp b/src/back_end/decentralized_pgo.cpp
+--- a/src/back_end/decentralized_pgo.cpp	2026-12-01 21:15:12.681915538 +0000
++++ b/src/back_end/decentralized_pgo.cpp	2026-12-01 21:15:12.683527897 +0000
+@@ -1,4 +1,7 @@
+ #include "cslam/back_end/decentralized_pgo.h"
++#include "cslam/back_end/closure_filter.h"
++
++#include <cstdlib>
+ 
+ #define MAP_FRAME_ID(id) "robot" + std::to_string(id) + "_map"
+ #define CURRENT_FRAME_ID(id) "robot" + std::to_string(id) + "_current_pose"
+@@ -72,6 +75,19 @@
+   current_pose_estimates_ = boost::make_shared<gtsam::Values>();
+   odometry_pose_estimates_ = boost::make_shared<gtsam::Values>();
+ 
++  // EXPERIMENTAL switches (see header). Defaults keep the original behaviour.
++  {
++    auto env_d = [](const char *n, double d) { const char *v = std::getenv(n); return v ? std::atof(v) : d; };
++    exp_filter_ = env_d("CSLAM_FILTER", 0) != 0;
++    exp_filter_eps_ = env_d("CSLAM_FILTER_EPS", 20.0);
++    exp_inject_remaining_ = (robot_id_ == 0) ? (int)env_d("CSLAM_INJECT", 0) : 0;
++    exp_skip_idle_ = env_d("CSLAM_SKIP_IDLE", 0) != 0;
++    exp_skip_idle_max_s_ = env_d("CSLAM_SKIP_IDLE_MAX_S", 30.0);
++    RCLCPP_WARN(node_->get_logger(),
++                "[EXP] filter=%d eps=%.1f inject=%d skip_idle=%d (max %.0f s)", (int)exp_filter_,
++                exp_filter_eps_, exp_inject_remaining_, (int)exp_skip_idle_, exp_skip_idle_max_s_);
++  }
++
+   // Optimization timers
+   optimization_timer_ = node_->create_wall_timer(
+       std::chrono::milliseconds(pose_graph_optimization_start_period_ms_),
+@@ -308,6 +324,27 @@
+     inter_robot_loop_closures_[{std::min(msg->robot0_id, msg->robot1_id),
+                                 std::max(msg->robot0_id, msg->robot1_id)}]
+         .push_back(factor);
++
++    // EXPERIMENTAL: inject a wrong closure (same measurement, other keyframe of robot 1, 30-300 keyframes away)
++    if (exp_inject_remaining_ > 0)
++    {
++      std::uniform_int_distribution<int> off(30, 300), sgn(0, 1);
++      int j = (int)msg->robot1_keyframe_id + (sgn(exp_rng_) ? 1 : -1) * off(exp_rng_);
++      if (j < 0)
++        j = (int)msg->robot1_keyframe_id + off(exp_rng_);
++      gtsam::LabeledSymbol wrong_to(GRAPH_LABEL, robot1_c, (unsigned int)j);
++      gtsam::BetweenFactor<gtsam::Pose3> wrong(symbol_from, wrong_to, measurement,
++                                               default_noise_model_);
++      inter_robot_loop_closures_[{std::min(msg->robot0_id, msg->robot1_id),
++                                  std::max(msg->robot0_id, msg->robot1_id)}]
++          .push_back(wrong);
++      exp_injected_.insert({symbol_from.key(), wrong_to.key()});
++      exp_inject_remaining_--;
++      exp_injected_total_++;
++      RCLCPP_WARN(node_->get_logger(), "[EXP] injected wrong closure %d (%d,%d)->(%d,%d)",
++                  exp_injected_total_, (int)msg->robot0_keyframe_id, (int)msg->robot0_id,
++                  j, (int)msg->robot1_id);
++    }
+     if (msg->robot0_id == robot_id_)
+     {
+       connected_robots_.insert(msg->robot1_id);
+@@ -546,6 +583,17 @@
+   if (optimizer_state_ == OptimizerState::IDLE &&
+       odometry_pose_estimates_->size() > 0)
+   {
++    if (exp_skip_idle_ && exp_has_last_ &&
++        odometry_pose_estimates_->size() == exp_last_vertices_ &&
++        exp_count_inter_closures() == exp_last_inter_ &&
++        (node_->now() - exp_last_opt_time_).seconds() < exp_skip_idle_max_s_)
++    {
++      return; // nothing new locally and the last optimization is recent
++    }
++    exp_last_vertices_ = odometry_pose_estimates_->size();
++    exp_last_inter_ = exp_count_inter_closures();
++    exp_last_opt_time_ = node_->now();
++    exp_has_last_ = true;
+     reinitialize_received_pose_graphs();
+     resquest_current_neighbors();
+     start_waiting();
+@@ -630,9 +678,48 @@
+       }
+     }
+   }
++  if (exp_filter_)
++  {
++    // split off inter-robot between factors, filter them, rebuild the graph
++    auto filtered = boost::make_shared<gtsam::NonlinearFactorGraph>();
++    std::vector<gtsam::BetweenFactor<gtsam::Pose3>> inter;
++    for (const auto &f : *graph)
++    {
++      auto b = boost::dynamic_pointer_cast<gtsam::BetweenFactor<gtsam::Pose3>>(f);
++      if (b && gtsam::LabeledSymbol(b->key1()).label() != gtsam::LabeledSymbol(b->key2()).label())
++        inter.push_back(*b);
++      else
++        filtered->push_back(f);
++    }
++    std::vector<bool> keep = closure_filter::pcm_keep(inter, *estimates, exp_filter_eps_);
++    int kept = 0, kept_injected = 0, injected_present = 0;
++    for (size_t i = 0; i < inter.size(); i++)
++    {
++      bool is_inj = exp_injected_.count({inter[i].key1(), inter[i].key2()}) > 0;
++      injected_present += is_inj;
++      if (keep[i])
++      {
++        filtered->push_back(inter[i]);
++        kept++;
++        kept_injected += is_inj;
++      }
++    }
++    RCLCPP_WARN(node_->get_logger(),
++                "[EXP] closure filter: inter-robot closures %d -> kept %d | injected present %d, kept %d",
++                (int)inter.size(), kept, injected_present, kept_injected);
++    graph = filtered;
++  }
+   return {graph, estimates};
+ }
+ 
++size_t DecentralizedPGO::exp_count_inter_closures() const
++{
++  size_t n = 0;
++  for (const auto &kv : inter_robot_loop_closures_)
++    n += kv.second.size();
++  return n;
++}
++
+ void DecentralizedPGO::optimized_estimates_callback(
+     const cslam_common_interfaces::msg::OptimizationResult::ConstSharedPtr
+         msg)

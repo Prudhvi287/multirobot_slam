@@ -1,0 +1,12 @@
+keyframes: 794, span 323.4 s
+loading checkpoint '/media/prudhvi/Skyeris/multirobot_slam/Swarm-SLAM/install/cslam/share/cslam/models/resnet18_64.pth'
+[INFO] [1796287384.164259046] [rosbag2_storage]: Opened database '../datasets/Graco_Ground/Graco-1/ground-04_0.db3' for READ_ONLY.
+  processed 500 matching messages
+  processed 1000 matching messages
+  processed 1500 matching messages
+  processed 2000 matching messages
+  processed 2500 matching messages
+  processed 3000 matching messages
+keyframes with a GPS fix: 794 of 794
+keyframes with lidar 794, image 793, both 793 of 794
+wrote feats/robot1.npz

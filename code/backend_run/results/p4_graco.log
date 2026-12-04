@@ -1,0 +1,42 @@
+[01:20:35] python3 ../phase4.py graco 3 0,5,10,20
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco rate 0 trial 0 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco rate 5 trial 0 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco rate 5 trial 1 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco rate 5 trial 2 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco rate 10 trial 0 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco rate 10 trial 1 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco rate 10 trial 2 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco rate 20 trial 0 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco rate 20 trial 1 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco rate 20 trial 2 done

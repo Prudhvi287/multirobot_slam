@@ -1,0 +1,21 @@
+[01:11:22] python3 ../phase1a.py
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti A_chain {'start_sec': 0.005, 'start_cost': 2605.958, 'start_ate': 11.208, 'lm_iters': 6, 'lm_cost': 24.439, 'lm_ate': 16.376, 'gnc_sec': 1.07, 'gnc_cost': 763.326, 'gnc_ate': 11.529, 'gnc_kept': 3}
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti B_last {'start_sec': 0.008, 'start_cost': 277001.417, 'start_ate': 66.095, 'lm_iters': 7, 'lm_cost': 24.439, 'lm_ate': 16.234, 'gnc_sec': 5.593, 'gnc_cost': 763.321, 'gnc_ate': 11.528, 'gnc_kept': 3}
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti C1_stage1_LM {'start_sec': 0.006, 'start_cost': 19598.364, 'start_ate': 22.378, 'lm_iters': 6, 'lm_cost': 24.439, 'lm_ate': 16.376, 'gnc_sec': 2.245, 'gnc_cost': 763.328, 'gnc_ate': 11.53, 'gnc_kept': 3}
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti C1t_stage1_LM_timecov {'start_sec': 0.006, 'start_cost': 19713.012, 'start_ate': 22.424, 'lm_iters': 6, 'lm_cost': 24.439, 'lm_ate': 16.376, 'gnc_sec': 2.251, 'gnc_cost': 763.328, 'gnc_ate': 11.53, 'gnc_kept': 3}
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti C2_stage1_GNC {'start_sec': 0.006, 'start_cost': 3550.996, 'start_ate': 13.306, 'lm_iters': 6, 'lm_cost': 24.439, 'lm_ate': 16.376, 'gnc_sec': 1.334, 'gnc_cost': 763.329, 'gnc_ate': 11.53, 'gnc_kept': 3}
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco A_chain {'start_sec': 0.005, 'start_cost': 9874215.379, 'start_ate': 43.73, 'lm_iters': 6, 'lm_cost': 1034.455, 'lm_ate': 21.997, 'gnc_sec': 4.345, 'gnc_cost': 10447.09, 'gnc_ate': 19.053, 'gnc_kept': 18}
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco B_last {'start_sec': 0.005, 'start_cost': 771728.566, 'start_ate': 20.59, 'lm_iters': 6, 'lm_cost': 1034.474, 'lm_ate': 22.476, 'gnc_sec': 2.905, 'gnc_cost': 10447.434, 'gnc_ate': 19.1, 'gnc_kept': 18}
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco C1_stage1_LM {'start_sec': 0.006, 'start_cost': 223048.345, 'start_ate': 18.157, 'lm_iters': 6, 'lm_cost': 1034.455, 'lm_ate': 22.04, 'gnc_sec': 2.589, 'gnc_cost': 10447.087, 'gnc_ate': 19.051, 'gnc_kept': 18}
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco C1t_stage1_LM_timecov {'start_sec': 0.006, 'start_cost': 230342.838, 'start_ate': 18.199, 'lm_iters': 6, 'lm_cost': 1034.455, 'lm_ate': 22.04, 'gnc_sec': 2.558, 'gnc_cost': 10447.087, 'gnc_ate': 19.051, 'gnc_kept': 18}
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+graco C2_stage1_GNC {'start_sec': 0.035, 'start_cost': 41254.992, 'start_ate': 16.839, 'lm_iters': 6, 'lm_cost': 1034.455, 'lm_ate': 22.044, 'gnc_sec': 1.841, 'gnc_cost': 10447.104, 'gnc_ate': 19.051, 'gnc_kept': 18}

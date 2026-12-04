@@ -1,0 +1,3627 @@
+true pairs available 971 (using 40); plausible false pairs available 0 (using 0, similarity >= 0.798)
+/usr/lib/python3/dist-packages/scipy/__init__.py:146: UserWarning: A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+[INFO] [1796301406.363475515] [rosbag2_storage]: Opened database '/media/prudhvi/Skyeris/multirobot_slam/datasets/Graco_Ground/Graco-0/ground-01_0.db3' for READ_ONLY.
+robot 0: 14 of 14 scans found
+[INFO] [1796301409.667822006] [rosbag2_storage]: Opened database '/media/prudhvi/Skyeris/multirobot_slam/datasets/Graco_Ground/Graco-1/ground-04_0.db3' for READ_ONLY.
+robot 1: 25 of 25 scans found
+[INFO] [1796301416.081799095] [rosbag2_storage]: Opened database '/media/prudhvi/Skyeris/multirobot_slam/datasets/Graco_Ground/Graco-2/ground-05_0.db3' for READ_ONLY.
+robot 2: 40 of 40 scans found
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 227
+Num vertices: 1495
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 67
+Num vertices: 904
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 22
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 110
+Num vertices: 751
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 170
+Num vertices: 630
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 167
+Num vertices: 486
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 147
+Num vertices: 364
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 67
+Num vertices: 1325
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 48
+Num vertices: 1097
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 64
+Num vertices: 800
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 50
+Num vertices: 599
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 12
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 59
+Num vertices: 416
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 27
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 39
+Num vertices: 350
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 176
+Num vertices: 871
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 148
+Num vertices: 762
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 106
+Num vertices: 513
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 74
+Num vertices: 409
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 24
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 78
+Num vertices: 292
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 59
+Num vertices: 221
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 11
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 175
+Num vertices: 888
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 23
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 133
+Num vertices: 714
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 157
+Num vertices: 572
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 72
+Num vertices: 368
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 80
+Num vertices: 302
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 23
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 84
+Num vertices: 233
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 68
+Num vertices: 1072
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 50
+Num vertices: 956
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 55
+Num vertices: 702
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 22
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 54
+Num vertices: 546
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 51
+Num vertices: 338
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 43
+Num vertices: 246
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 79
+Num vertices: 1040
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 50
+Num vertices: 928
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 56
+Num vertices: 684
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 58
+Num vertices: 535
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 21
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 48
+Num vertices: 380
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 32
+Num vertices: 290
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 13
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 67
+Num vertices: 1254
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 13
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 46
+Num vertices: 976
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 58
+Num vertices: 746
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 64
+Num vertices: 556
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 78
+Num vertices: 413
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 22
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 37
+Num vertices: 313
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 80
+Num vertices: 1270
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 10
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 32
+Num vertices: 853
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 38
+Num vertices: 718
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 57
+Num vertices: 581
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 10
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 35
+Num vertices: 371
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 30
+Num vertices: 268
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 72
+Num vertices: 1070
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 56
+Num vertices: 959
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 63
+Num vertices: 692
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 24
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 65
+Num vertices: 545
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 72
+Num vertices: 362
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 63
+Num vertices: 292
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 70
+Num vertices: 1532
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 19
+Num vertices: 951
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 41
+Num vertices: 783
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 65
+Num vertices: 650
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 28
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 57
+Num vertices: 457
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 22
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 81
+Num vertices: 356
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+  pair 10 / 40
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 157
+Num vertices: 911
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 123
+Num vertices: 775
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 102
+Num vertices: 528
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 90
+Num vertices: 440
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 83
+Num vertices: 303
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 82
+Num vertices: 221
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 146
+Num vertices: 835
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 21
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 119
+Num vertices: 715
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 22
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 106
+Num vertices: 551
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 101
+Num vertices: 409
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 61
+Num vertices: 282
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 21
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 72
+Num vertices: 238
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 70
+Num vertices: 963
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 21
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 55
+Num vertices: 850
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 21
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 60
+Num vertices: 576
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 55
+Num vertices: 445
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 21
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 67
+Num vertices: 342
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 23
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 60
+Num vertices: 288
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 60
+Num vertices: 1250
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 34
+Num vertices: 1011
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 12
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 42
+Num vertices: 686
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 42
+Num vertices: 541
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 42
+Num vertices: 379
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 27
+Num vertices: 298
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 11
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 55
+Num vertices: 1081
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 27
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 30
+Num vertices: 915
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 40
+Num vertices: 676
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 41
+Num vertices: 545
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 48
+Num vertices: 395
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 37
+Num vertices: 306
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 72
+Num vertices: 1186
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 50
+Num vertices: 979
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 51
+Num vertices: 665
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 57
+Num vertices: 564
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 41
+Num vertices: 394
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 35
+Num vertices: 284
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 12
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 84
+Num vertices: 1225
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 38
+Num vertices: 958
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 48
+Num vertices: 669
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 45
+Num vertices: 533
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 60
+Num vertices: 388
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 35
+Num vertices: 301
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 72
+Num vertices: 1166
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 40
+Num vertices: 927
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 41
+Num vertices: 669
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 42
+Num vertices: 504
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 12
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 41
+Num vertices: 366
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 39
+Num vertices: 261
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 137
+Num vertices: 1220
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 25
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 45
+Num vertices: 850
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 24
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 67
+Num vertices: 721
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 88
+Num vertices: 567
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 47
+Num vertices: 372
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 13
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 36
+Num vertices: 266
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 13
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 86
+Num vertices: 1324
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 21
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 61
+Num vertices: 1036
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 23
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 72
+Num vertices: 756
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 21
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 68
+Num vertices: 567
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 25
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 51
+Num vertices: 373
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 49
+Num vertices: 315
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+  pair 20 / 40
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 80
+Num vertices: 1018
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 51
+Num vertices: 908
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 43
+Num vertices: 659
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 13
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 51
+Num vertices: 555
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 46
+Num vertices: 378
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 12
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 49
+Num vertices: 279
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 91
+Num vertices: 1221
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 24
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 52
+Num vertices: 934
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 53
+Num vertices: 698
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 11
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 46
+Num vertices: 543
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 47
+Num vertices: 381
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 45
+Num vertices: 275
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 99
+Num vertices: 1309
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 26
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 57
+Num vertices: 1018
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 40
+Num vertices: 679
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 49
+Num vertices: 567
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 48
+Num vertices: 411
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 32
+Num vertices: 296
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 119
+Num vertices: 1310
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 22
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 45
+Num vertices: 1011
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 54
+Num vertices: 720
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 66
+Num vertices: 584
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 22
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 45
+Num vertices: 413
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 43
+Num vertices: 294
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 34
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 95
+Num vertices: 1297
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 45
+Num vertices: 1021
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 68
+Num vertices: 700
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 61
+Num vertices: 598
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 41
+Num vertices: 423
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 51
+Num vertices: 326
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 74
+Num vertices: 1093
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 23
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 52
+Num vertices: 990
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 45
+Num vertices: 719
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 59
+Num vertices: 586
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 67
+Num vertices: 370
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 37
+Num vertices: 263
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 56
+Num vertices: 1158
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 23
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 39
+Num vertices: 990
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 12
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 41
+Num vertices: 617
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 12
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 54
+Num vertices: 514
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 38
+Num vertices: 371
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 29
+Num vertices: 283
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 9
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 136
+Num vertices: 1305
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 33
+Num vertices: 861
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 79
+Num vertices: 672
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 21
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 113
+Num vertices: 618
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 21
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 115
+Num vertices: 458
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 22
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 135
+Num vertices: 358
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 24
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 45
+Num vertices: 1084
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 12
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 32
+Num vertices: 909
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 58
+Num vertices: 668
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 28
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 47
+Num vertices: 504
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 44
+Num vertices: 333
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 35
+Num vertices: 238
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 77
+Num vertices: 1388
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 22
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 41
+Num vertices: 1149
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 50
+Num vertices: 783
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 44
+Num vertices: 617
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 37
+Num vertices: 389
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 12
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 31
+Num vertices: 336
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+  pair 30 / 40
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 70
+Num vertices: 1141
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 56
+Num vertices: 949
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 60
+Num vertices: 652
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 60
+Num vertices: 527
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 46
+Num vertices: 355
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 11
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 32
+Num vertices: 259
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 88
+Num vertices: 1402
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 50
+Num vertices: 1123
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 63
+Num vertices: 775
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 12
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 53
+Num vertices: 600
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 45
+Num vertices: 448
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 35
+Num vertices: 318
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 12
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 98
+Num vertices: 1343
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 22
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 49
+Num vertices: 894
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 22
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 86
+Num vertices: 663
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 22
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 105
+Num vertices: 586
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 123
+Num vertices: 437
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 105
+Num vertices: 331
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 76
+Num vertices: 1270
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 36
+Num vertices: 1056
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 24
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 37
+Num vertices: 772
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 56
+Num vertices: 593
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 45
+Num vertices: 443
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 41
+Num vertices: 372
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 23
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 83
+Num vertices: 1475
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 24
+Num vertices: 955
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 9
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 50
+Num vertices: 721
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 82
+Num vertices: 623
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 23
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 80
+Num vertices: 426
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 77
+Num vertices: 339
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 54
+Num vertices: 1087
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 47
+Num vertices: 918
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 62
+Num vertices: 644
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 50
+Num vertices: 503
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 24
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 61
+Num vertices: 334
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 21
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 64
+Num vertices: 265
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 157
+Num vertices: 1467
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 35
+Num vertices: 865
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 12
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 111
+Num vertices: 757
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 22
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 140
+Num vertices: 650
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 157
+Num vertices: 474
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 21
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 147
+Num vertices: 371
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 62
+Num vertices: 1390
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 32
+Num vertices: 1047
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 15
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 42
+Num vertices: 771
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 47
+Num vertices: 615
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 46
+Num vertices: 459
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 34
+Num vertices: 321
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 17
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 168
+Num vertices: 977
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 22
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 117
+Num vertices: 744
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 24
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 96
+Num vertices: 526
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 93
+Num vertices: 441
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 20
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 96
+Num vertices: 344
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 126
+Num vertices: 267
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 78
+Num vertices: 1286
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 23
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 48
+Num vertices: 1031
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1
+GNC rotation estimation noise bound squared:1
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 63
+Num vertices: 709
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:1.5
+GNC rotation estimation noise bound squared:2.25
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 14
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 68
+Num vertices: 553
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:2
+GNC rotation estimation noise bound squared:4
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 18
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 46
+Num vertices: 409
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:3
+GNC rotation estimation noise bound squared:9
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 16
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+Starting scale solver (only selecting inliers if scale estimation has been disabled).
+Scale estimation complete.
+Max core number: 46
+Num vertices: 322
+Max Clique of scale estimation inliers: 
+Using chain graph for GNC rotation.
+Starting rotation solver.
+GNC rotation estimation noise bound:4
+GNC rotation estimation noise bound squared:16
+GNC-TLS solver terminated due to cost convergence.
+Cost diff: 0
+Iterations: 19
+Rotation estimation complete.
+Starting translation solver.
+Translation estimation complete.
+  pair 40 / 40
+
+registration backend: cslam TEASER++ (stock)
+pairs: 40 true, 0 false;  min inliers 60;  estimate uses 177 registrations and 2672 keyframes
+
+voxel  payload            B/cloud    true ok      agree false accept     s/reg     verif MB    total MB*
+0.50   float32              70926       0.53       1.00          nan      0.12        12.55        13.36
+0.50   quantised+zlib       16620       0.15       0.29          nan      0.12         2.94         3.74
+0.75   quantised+zlib       13234       0.20       0.38          nan      0.09         2.34         3.14
+1.00   quantised+zlib       10878       0.28       0.48          nan      0.07         1.93         2.73
+1.50   quantised+zlib        7934       0.28       0.43          nan      0.05         1.40         2.21
+2.00   quantised+zlib        6088       0.25       0.38          nan      0.03         1.08         1.88
+* total with 300 B descriptors (2-bit); with float32 descriptors add 12.8 MB instead of 0.80 MB
+
+wrote payload_results/payload_table.csv and payload_results.json

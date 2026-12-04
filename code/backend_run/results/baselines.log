@@ -1,0 +1,7 @@
+[01:11:16] python3 ../baselines.py
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti {"n_inter": 4, "chain": {"cost": 2605.958460315611, "ate": 11.207990892355172}, "lm": {"cost": 24.439226298819122, "ate": 16.376307114985934, "iters": 6, "sec": 0.2268080711364746}, "gnc": {"cost": 763.3257235819485, "ate": 11.529108686251185, "sec": 1.1736249923706055}}
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+   gnc inter weights [1.0, 1.0, 1.0, 0.0]
+graco {"n_inter": 39, "chain": {"cost": 9874215.379450224, "ate": 43.7302586831248}, "lm": {"cost": 1034.454860813073, "ate": 21.997327759833013, "iters": 6, "sec": 0.16393375396728516}, "gnc": {"cost": 10447.090357070743, "ate": 19.052609314223524, "sec": 4.170941114425659}}
+   gnc inter weights [0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 1.0, 0.0, 0.0, 1.0, 1.0, 0.0, 1.0, 0.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 1.0, 0.0, 1.0, 1.0, 1.0, 0.0]

@@ -1,0 +1,19 @@
+diff --git a/config/graco_lidar.yaml b/config/graco_lidar.yaml
+index 71e85c2..046b32c 100644
+--- a/config/graco_lidar.yaml
++++ b/config/graco_lidar.yaml
+@@ -32,11 +32,12 @@
+       max_waiting_time_sec: 3600
+       enable_broadcast_tf_frames: true
+     evaluation:
+-      enable_logs: false
++      enable_logs: true
+       log_folder: "results"
+-      enable_gps_recording: false
++      enable_gps_recording: true
+       gps_topic: "gps/fix"
+       enable_sparsification_comparison: false
++      enable_pose_timestamps_recording: true
+     visualization:
+       enable: true
+       publishing_period_ms: 1000

@@ -1,0 +1,17 @@
+robot_id,0
+origin_robot_id,0
+max_nb_robots,2
+total_nb_successful_matches,4
+total_nb_failed_matches,0
+total_nb_vertices_transmitted,2
+total_nb_matches_selected,2
+total_front_end_cumulative_communication_bytes,6700800
+total_sparsification_cumulative_computation_time,0.036861
+latest_pgo_time,11186
+total_pgo_time,144950
+nb_edges,4007
+nb_vertices,4006
+total_error,1.653743
+inter_robot_loop_closures,2
+error,0.033711
+error,0.052981

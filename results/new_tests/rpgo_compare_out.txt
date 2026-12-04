@@ -1,0 +1,33 @@
+snapshot ../results/02-12-2026_11-38-59_experiment_robot_0/02-12-2026_12-06-03/: 90 real closures
+   rpgo failed: rpgo_gnc Command '['/media/prudhvi/Skyeris/multirobot_slam/third_party/Kimera-RPGO/build/RpgoDriver', '/tmp/s
+sc=random k=30 t=0 stock=75.8 sym=19.6 sym_fk=0 sym_rd=1 rpgo_gnc=nan rpgo_pcmT=101.7 rpgo_pcmT_fk=29 rpgo_pcmT_rd=1 rpgo_pcmL=95.6 rpgo_pcmL_fk=30 rpgo_pcmL_rd=0 rpgo_pcmL_gnc=20.0 rpgo_pcmL_gnc_fk=30 rpgo_pcmL_gnc_rd=0
+   rpgo failed: rpgo_gnc Command '['/media/prudhvi/Skyeris/multirobot_slam/third_party/Kimera-RPGO/build/RpgoDriver', '/tmp/s
+sc=random k=30 t=1 stock=1601.5 sym=19.6 sym_fk=1 sym_rd=1 rpgo_gnc=nan rpgo_pcmT=101.6 rpgo_pcmT_fk=30 rpgo_pcmT_rd=2 rpgo_pcmL=101.0 rpgo_pcmL_fk=30 rpgo_pcmL_rd=0 rpgo_pcmL_gnc=20.0 rpgo_pcmL_gnc_fk=30 rpgo_pcmL_gnc_rd=0
+   rpgo failed: rpgo_gnc Command '['/media/prudhvi/Skyeris/multirobot_slam/third_party/Kimera-RPGO/build/RpgoDriver', '/tmp/s
+sc=random k=150 t=0 stock=584.7 sym=19.8 sym_fk=8 sym_rd=3 rpgo_gnc=nan rpgo_pcmT=99.5 rpgo_pcmT_fk=150 rpgo_pcmT_rd=1 rpgo_pcmL=99.4 rpgo_pcmL_fk=150 rpgo_pcmL_rd=0 rpgo_pcmL_gnc=36.9 rpgo_pcmL_gnc_fk=150 rpgo_pcmL_gnc_rd=0
+   rpgo failed: rpgo_gnc Command '['/media/prudhvi/Skyeris/multirobot_slam/third_party/Kimera-RPGO/build/RpgoDriver', '/tmp/s
+sc=random k=150 t=1 stock=96.0 sym=19.6 sym_fk=2 sym_rd=1 rpgo_gnc=nan rpgo_pcmT=88.3 rpgo_pcmT_fk=151 rpgo_pcmT_rd=2 rpgo_pcmL=88.3 rpgo_pcmL_fk=150 rpgo_pcmL_rd=0 rpgo_pcmL_gnc=45.8 rpgo_pcmL_gnc_fk=150 rpgo_pcmL_gnc_rd=0
+   rpgo failed: rpgo_gnc Command '['/media/prudhvi/Skyeris/multirobot_slam/third_party/Kimera-RPGO/build/RpgoDriver', '/tmp/s
+sc=agree40 k=30 t=0 stock=21.9 sym=19.6 sym_fk=0 sym_rd=1 rpgo_gnc=nan rpgo_pcmT=19.0 rpgo_pcmT_fk=9 rpgo_pcmT_rd=17 rpgo_pcmL=23.8 rpgo_pcmL_fk=19 rpgo_pcmL_rd=12 rpgo_pcmL_gnc=19.6 rpgo_pcmL_gnc_fk=19 rpgo_pcmL_gnc_rd=12
+   rpgo failed: rpgo_gnc Command '['/media/prudhvi/Skyeris/multirobot_slam/third_party/Kimera-RPGO/build/RpgoDriver', '/tmp/s
+sc=agree40 k=30 t=1 stock=19.6 sym=19.6 sym_fk=0 sym_rd=1 rpgo_gnc=nan rpgo_pcmT=25.6 rpgo_pcmT_fk=5 rpgo_pcmT_rd=15 rpgo_pcmL=22.9 rpgo_pcmL_fk=21 rpgo_pcmL_rd=16 rpgo_pcmL_gnc=18.6 rpgo_pcmL_gnc_fk=21 rpgo_pcmL_gnc_rd=16
+   rpgo failed: rpgo_gnc Command '['/media/prudhvi/Skyeris/multirobot_slam/third_party/Kimera-RPGO/build/RpgoDriver', '/tmp/s
+sc=agree40 k=150 t=0 stock=43.1 sym=19.6 sym_fk=0 sym_rd=1 rpgo_gnc=nan rpgo_pcmT=33.8 rpgo_pcmT_fk=100 rpgo_pcmT_rd=76 rpgo_pcmL=43.3 rpgo_pcmL_fk=107 rpgo_pcmL_rd=44 rpgo_pcmL_gnc=20.0 rpgo_pcmL_gnc_fk=107 rpgo_pcmL_gnc_rd=44
+   rpgo failed: rpgo_gnc Command '['/media/prudhvi/Skyeris/multirobot_slam/third_party/Kimera-RPGO/build/RpgoDriver', '/tmp/s
+sc=agree40 k=150 t=1 stock=46.6 sym=19.6 sym_fk=0 sym_rd=1 rpgo_gnc=nan rpgo_pcmT=40.7 rpgo_pcmT_fk=83 rpgo_pcmT_rd=73 rpgo_pcmL=44.7 rpgo_pcmL_fk=95 rpgo_pcmL_rd=44 rpgo_pcmL_gnc=18.5 rpgo_pcmL_gnc_fk=95 rpgo_pcmL_gnc_rd=44
+   rpgo failed: rpgo_gnc Command '['/media/prudhvi/Skyeris/multirobot_slam/third_party/Kimera-RPGO/build/RpgoDriver', '/tmp/s
+sc=nearfix k=30 t=0 stock=126.7 sym=19.9 sym_fk=15 sym_rd=3 rpgo_gnc=nan rpgo_pcmT=117.6 rpgo_pcmT_fk=29 rpgo_pcmT_rd=0 rpgo_pcmL=117.4 rpgo_pcmL_fk=30 rpgo_pcmL_rd=0 rpgo_pcmL_gnc=81.7 rpgo_pcmL_gnc_fk=30 rpgo_pcmL_gnc_rd=0
+   rpgo failed: rpgo_gnc Command '['/media/prudhvi/Skyeris/multirobot_slam/third_party/Kimera-RPGO/build/RpgoDriver', '/tmp/s
+sc=nearfix k=30 t=1 stock=21.5 sym=19.0 sym_fk=16 sym_rd=1 rpgo_gnc=nan rpgo_pcmT=22.2 rpgo_pcmT_fk=30 rpgo_pcmT_rd=1 rpgo_pcmL=22.2 rpgo_pcmL_fk=30 rpgo_pcmL_rd=0 rpgo_pcmL_gnc=20.0 rpgo_pcmL_gnc_fk=30 rpgo_pcmL_gnc_rd=0
+   rpgo failed: rpgo_gnc Command '['/media/prudhvi/Skyeris/multirobot_slam/third_party/Kimera-RPGO/build/RpgoDriver', '/tmp/s
+sc=nearfix k=150 t=0 stock=23.7 sym=22.8 sym_fk=112 sym_rd=9 rpgo_gnc=nan rpgo_pcmT=22.7 rpgo_pcmT_fk=149 rpgo_pcmT_rd=1 rpgo_pcmL=22.7 rpgo_pcmL_fk=150 rpgo_pcmL_rd=0 rpgo_pcmL_gnc=19.6 rpgo_pcmL_gnc_fk=150 rpgo_pcmL_gnc_rd=0
+   rpgo failed: rpgo_gnc Command '['/media/prudhvi/Skyeris/multirobot_slam/third_party/Kimera-RPGO/build/RpgoDriver', '/tmp/s
+sc=nearfix k=150 t=1 stock=142.6 sym=20.2 sym_fk=110 sym_rd=3 rpgo_gnc=nan rpgo_pcmT=123.8 rpgo_pcmT_fk=150 rpgo_pcmT_rd=1 rpgo_pcmL=123.9 rpgo_pcmL_fk=150 rpgo_pcmL_rd=0 rpgo_pcmL_gnc=81.7 rpgo_pcmL_gnc_fk=150 rpgo_pcmL_gnc_rd=0
+
+MEDIAN ATE (m)                stock           sym      rpgo_gnc     rpgo_pcmT     rpgo_pcmL rpgo_pcmL_gnc   | fakes kept (sym, pcmT, pcmL) | real dropped (sym, pcmT, pcmL)
+random   k= 30               838.7          19.6           nan         101.7          98.3          20.0   | 0 30 30 | 1 2 0
+random   k=150               340.4          19.7           nan          93.9          93.9          41.3   | 5 150 150 | 2 2 0
+agree40  k= 30                20.7          19.6           nan          22.3          23.4          19.1   | 0 7 20 | 1 16 14
+agree40  k=150                44.9          19.6           nan          37.2          44.0          19.3   | 0 92 101 | 1 74 44
+nearfix  k= 30                74.1          19.4           nan          69.9          69.8          50.8   | 16 30 30 | 2 0 0
+nearfix  k=150                83.2          21.5           nan          73.3          73.3          50.7   | 111 150 150 | 6 1 0

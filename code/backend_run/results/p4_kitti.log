@@ -1,0 +1,42 @@
+[01:17:10] python3 ../phase4.py kitti 3 0,1,2,4
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti rate 0 trial 0 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti rate 1 trial 0 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti rate 1 trial 1 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti rate 1 trial 2 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti rate 2 trial 0 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti rate 2 trial 1 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti rate 2 trial 2 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti rate 4 trial 0 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti rate 4 trial 1 done
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+setMaxIterations: changing the max nr of iters might lead to less accurate solutions and is not recommended! 
+kitti rate 4 trial 2 done

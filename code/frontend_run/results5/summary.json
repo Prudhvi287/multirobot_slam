@@ -1,0 +1,74 @@
+{
+ "radius_m": 5.0,
+ "queries": 5666,
+ "queries_with_true_match": 1041,
+ "candidates": 11332,
+ "methods": {
+  "lidar only (ScanContext)": {
+   "AP": 0.9135178922039567,
+   "recall@P>=0.90": 0.8981748318924111,
+   "recall@P>=0.95": 0.8847262247838616,
+   "recall@P>=0.99": 0.7665706051873199,
+   "max_F1": 0.9239294710327457,
+   "n_candidates": 5666,
+   "precision_all": 0.17137310271796682
+  },
+  "camera only (CosPlace)": {
+   "AP": 0.17412644426742216,
+   "recall@P>=0.90": 0.09798270893371758,
+   "recall@P>=0.95": 0.043227665706051875,
+   "recall@P>=0.99": 0.024975984630163303,
+   "max_F1": 0.28902627511591966,
+   "n_candidates": 5666,
+   "precision_all": 0.044652312036710204
+  },
+  "fused product, lidar candidates": {
+   "AP": 0.6214164918333094,
+   "recall@P>=0.90": 0.43419788664745435,
+   "recall@P>=0.95": 0.3659942363112392,
+   "recall@P>=0.99": 0.30067243035542746,
+   "max_F1": 0.5991298943443133,
+   "n_candidates": 5666,
+   "precision_all": 0.17137310271796682
+  },
+  "fused product, both candidates": {
+   "AP": 0.4187299722490726,
+   "recall@P>=0.90": 0.31796349663784823,
+   "recall@P>=0.95": 0.3035542747358309,
+   "recall@P>=0.99": 0.2219020172910663,
+   "max_F1": 0.4833242208857299,
+   "n_candidates": 5666,
+   "precision_all": 0.09759971761383693
+  },
+  "fused logistic, lidar candidates": {
+   "AP": 0.9100143869403562,
+   "recall@P>=0.90": 0.8866474543707973,
+   "recall@P>=0.95": 0.8808837656099904,
+   "recall@P>=0.99": 0.7281460134486071,
+   "max_F1": 0.9191102123356926,
+   "n_candidates": 5666,
+   "precision_all": 0.17137310271796682
+  },
+  "fused logistic, both candidates": {
+   "AP": 0.9110203797676516,
+   "recall@P>=0.90": 0.8866474543707973,
+   "recall@P>=0.95": 0.8808837656099904,
+   "recall@P>=0.99": 0.7310278578290106,
+   "max_F1": 0.9194120628484541,
+   "n_candidates": 5666,
+   "precision_all": 0.17172608542181433
+  }
+ },
+ "curves": {},
+ "failure_overlap": {
+  "P(camera FP | lidar FP) at 5% FP each": 0.03359683794466403,
+  "independent expectation": 0.05,
+  "pearson(s_l, s_c) on false candidates": -0.1905045061637933
+ },
+ "descriptor_bytes_per_keyframe": {
+  "lidar": 4800,
+  "camera": 256,
+  "both": 5056
+ },
+ "keyframes_total": 2833
+}

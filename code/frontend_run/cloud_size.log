@@ -1,0 +1,18 @@
+/usr/lib/python3/dist-packages/scipy/__init__.py:146: UserWarning: A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+[INFO] [1796299620.734777996] [rosbag2_storage]: Opened database '/media/prudhvi/Skyeris/multirobot_slam/datasets/Graco_Ground/Graco-0/ground-01_0.db3' for READ_ONLY.
+  measured 20 of 100
+  measured 40 of 100
+  measured 60 of 100
+  measured 80 of 100
+  measured 100 of 100
+
+scans measured: 100 (raw points per scan, median 28935)
+voxel m        points      float32 B     compressed B  verification total MB
+0.25             9509         114114            22655          20.20 / 4.01
+0.50             6111          73332            16841          12.98 / 2.98
+1.00             3583          43002            11070           7.61 / 1.96
+2.00             1750          21006             6124           3.72 / 1.08
+
+descriptor traffic (keyframes x 4800 B): 12.83 MB
+verification traffic at the default 0.5 m voxel, float32: 12.98 MB  -> 50% of (descriptors + verification)

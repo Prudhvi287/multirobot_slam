@@ -1,0 +1,175 @@
+diff --git a/include/cslam/back_end/decentralized_pgo.h b/include/cslam/back_end/decentralized_pgo.h
+index 7c1e823..f674bc2 100644
+--- a/include/cslam/back_end/decentralized_pgo.h
++++ b/include/cslam/back_end/decentralized_pgo.h
+@@ -31,6 +31,8 @@
+ #include <future>
+ #include <gtsam/slam/dataset.h>
+ #include <list>
++#include <random>
++#include <set>
+ #include <thread>
+ 
+ #include "cslam/back_end/gtsam_utils.h"
+@@ -312,6 +314,22 @@ namespace cslam
+ 
+         bool enable_pose_timestamps_recording_;
+ 
++        // ---- EXPERIMENTAL (back-end study), all OFF by default; set through environment variables ----
++        //  CSLAM_FILTER=1          PCM consistency filter on inter-robot closures before every optimization
++        //  CSLAM_FILTER_EPS=20     PCM threshold (default 20)
++        //  CSLAM_INJECT=N          (robot 0 only) add N wrong inter-robot closures, one after each real one
++        //  CSLAM_SKIP_IDLE=1       skip an optimization when nothing changed locally, but run at least every
++        //  CSLAM_SKIP_IDLE_MAX_S=30  seconds
++        bool exp_filter_ = false, exp_skip_idle_ = false;
++        double exp_filter_eps_ = 20.0, exp_skip_idle_max_s_ = 30.0;
++        int exp_inject_remaining_ = 0, exp_injected_total_ = 0;
++        std::set<std::pair<gtsam::Key, gtsam::Key>> exp_injected_;
++        std::mt19937 exp_rng_{7};
++        size_t exp_last_vertices_ = 0, exp_last_inter_ = 0;
++        rclcpp::Time exp_last_opt_time_;
++        bool exp_has_last_ = false;
++        size_t exp_count_inter_closures() const;
++
+         std::map<std::pair<unsigned int, unsigned int>,
+                  std::vector<gtsam::BetweenFactor<gtsam::Pose3>>>
+             inter_robot_loop_closures_;
+diff --git a/src/back_end/decentralized_pgo.cpp b/src/back_end/decentralized_pgo.cpp
+index 0d2fe57..b023c03 100644
+--- a/src/back_end/decentralized_pgo.cpp
++++ b/src/back_end/decentralized_pgo.cpp
+@@ -1,4 +1,7 @@
+ #include "cslam/back_end/decentralized_pgo.h"
++#include "cslam/back_end/closure_filter.h"
++
++#include <cstdlib>
+ 
+ #define MAP_FRAME_ID(id) "robot" + std::to_string(id) + "_map"
+ #define CURRENT_FRAME_ID(id) "robot" + std::to_string(id) + "_current_pose"
+@@ -72,6 +75,19 @@ DecentralizedPGO::DecentralizedPGO(std::shared_ptr<rclcpp::Node> &node)
+   current_pose_estimates_ = boost::make_shared<gtsam::Values>();
+   odometry_pose_estimates_ = boost::make_shared<gtsam::Values>();
+ 
++  // EXPERIMENTAL switches (see header). Defaults keep the original behaviour.
++  {
++    auto env_d = [](const char *n, double d) { const char *v = std::getenv(n); return v ? std::atof(v) : d; };
++    exp_filter_ = env_d("CSLAM_FILTER", 0) != 0;
++    exp_filter_eps_ = env_d("CSLAM_FILTER_EPS", 20.0);
++    exp_inject_remaining_ = (robot_id_ == 0) ? (int)env_d("CSLAM_INJECT", 0) : 0;
++    exp_skip_idle_ = env_d("CSLAM_SKIP_IDLE", 0) != 0;
++    exp_skip_idle_max_s_ = env_d("CSLAM_SKIP_IDLE_MAX_S", 30.0);
++    RCLCPP_WARN(node_->get_logger(),
++                "[EXP] filter=%d eps=%.1f inject=%d skip_idle=%d (max %.0f s)", (int)exp_filter_,
++                exp_filter_eps_, exp_inject_remaining_, (int)exp_skip_idle_, exp_skip_idle_max_s_);
++  }
++
+   // Optimization timers
+   optimization_timer_ = node_->create_wall_timer(
+       std::chrono::milliseconds(pose_graph_optimization_start_period_ms_),
+@@ -308,6 +324,39 @@ void DecentralizedPGO::inter_robot_loop_closure_callback(
+     inter_robot_loop_closures_[{std::min(msg->robot0_id, msg->robot1_id),
+                                 std::max(msg->robot0_id, msg->robot1_id)}]
+         .push_back(factor);
++
++    // EXPERIMENTAL: inject a wrong closure. Only for closures that involve this robot (robot 0), and the wrong
++    // end is moved to one of this robot's OWN keyframes 30-300 away, so the keyframe is guaranteed to exist
++    // and the closure stays between two robots that are in this robot's merged graph.
++    bool involves_me = (msg->robot0_id == robot_id_ || msg->robot1_id == robot_id_);
++    if (exp_inject_remaining_ > 0 && involves_me)
++    {
++      bool me_first = (msg->robot0_id == robot_id_);
++      int orig = me_first ? (int)msg->robot0_keyframe_id : (int)msg->robot1_keyframe_id;
++      int n_own = (int)odometry_pose_estimates_->size();
++      std::uniform_int_distribution<int> off(30, 300), sgn(0, 1);
++      int d = off(exp_rng_) * (sgn(exp_rng_) ? 1 : -1);
++      int j = orig + d;
++      if (j < 0 || j >= n_own)
++        j = orig - d;
++      if (j >= 0 && j < n_own)
++      {
++        gtsam::LabeledSymbol wrong_from = me_first ? gtsam::LabeledSymbol(GRAPH_LABEL, robot0_c, (unsigned int)j) : symbol_from;
++        gtsam::LabeledSymbol wrong_to = me_first ? symbol_to : gtsam::LabeledSymbol(GRAPH_LABEL, robot1_c, (unsigned int)j);
++        gtsam::BetweenFactor<gtsam::Pose3> wrong(wrong_from, wrong_to, measurement,
++                                                 default_noise_model_);
++        inter_robot_loop_closures_[{std::min(msg->robot0_id, msg->robot1_id),
++                                    std::max(msg->robot0_id, msg->robot1_id)}]
++            .push_back(wrong);
++        exp_injected_.insert({wrong_from.key(), wrong_to.key()});
++        exp_inject_remaining_--;
++        exp_injected_total_++;
++        RCLCPP_WARN(node_->get_logger(),
++                    "[EXP] injected wrong closure %d: real (%d,%d)->(%d,%d), wrong end moved to own keyframe %d (of %d)",
++                    exp_injected_total_, (int)msg->robot0_keyframe_id, (int)msg->robot0_id,
++                    (int)msg->robot1_keyframe_id, (int)msg->robot1_id, j, n_own);
++      }
++    }
+     if (msg->robot0_id == robot_id_)
+     {
+       connected_robots_.insert(msg->robot1_id);
+@@ -546,6 +595,17 @@ void DecentralizedPGO::optimization_callback()
+   if (optimizer_state_ == OptimizerState::IDLE &&
+       odometry_pose_estimates_->size() > 0)
+   {
++    if (exp_skip_idle_ && exp_has_last_ &&
++        odometry_pose_estimates_->size() == exp_last_vertices_ &&
++        exp_count_inter_closures() == exp_last_inter_ &&
++        (node_->now() - exp_last_opt_time_).seconds() < exp_skip_idle_max_s_)
++    {
++      return; // nothing new locally and the last optimization is recent
++    }
++    exp_last_vertices_ = odometry_pose_estimates_->size();
++    exp_last_inter_ = exp_count_inter_closures();
++    exp_last_opt_time_ = node_->now();
++    exp_has_last_ = true;
+     reinitialize_received_pose_graphs();
+     resquest_current_neighbors();
+     start_waiting();
+@@ -630,9 +690,48 @@ DecentralizedPGO::aggregate_pose_graphs()
+       }
+     }
+   }
++  if (exp_filter_)
++  {
++    // split off inter-robot between factors, filter them, rebuild the graph
++    auto filtered = boost::make_shared<gtsam::NonlinearFactorGraph>();
++    std::vector<gtsam::BetweenFactor<gtsam::Pose3>> inter;
++    for (const auto &f : *graph)
++    {
++      auto b = boost::dynamic_pointer_cast<gtsam::BetweenFactor<gtsam::Pose3>>(f);
++      if (b && gtsam::LabeledSymbol(b->key1()).label() != gtsam::LabeledSymbol(b->key2()).label())
++        inter.push_back(*b);
++      else
++        filtered->push_back(f);
++    }
++    std::vector<bool> keep = closure_filter::pcm_keep(inter, *estimates, exp_filter_eps_);
++    int kept = 0, kept_injected = 0, injected_present = 0;
++    for (size_t i = 0; i < inter.size(); i++)
++    {
++      bool is_inj = exp_injected_.count({inter[i].key1(), inter[i].key2()}) > 0;
++      injected_present += is_inj;
++      if (keep[i])
++      {
++        filtered->push_back(inter[i]);
++        kept++;
++        kept_injected += is_inj;
++      }
++    }
++    RCLCPP_WARN(node_->get_logger(),
++                "[EXP] closure filter: inter-robot closures %d -> kept %d | injected present %d, kept %d",
++                (int)inter.size(), kept, injected_present, kept_injected);
++    graph = filtered;
++  }
+   return {graph, estimates};
+ }
+ 
++size_t DecentralizedPGO::exp_count_inter_closures() const
++{
++  size_t n = 0;
++  for (const auto &kv : inter_robot_loop_closures_)
++    n += kv.second.size();
++  return n;
++}
++
+ void DecentralizedPGO::optimized_estimates_callback(
+     const cslam_common_interfaces::msg::OptimizationResult::ConstSharedPtr
+         msg)

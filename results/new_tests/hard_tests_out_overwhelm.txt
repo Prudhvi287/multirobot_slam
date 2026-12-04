@@ -1,0 +1,16 @@
+snapshot ../results/02-12-2026_11-38-59_experiment_robot_0/02-12-2026_12-06-03/: 90 real closures, 2 robots
+sc=agree k=100 t=0 stock=33.9 stock_fk=60 old=22.4 old_fk=25 old_rd=32 sym=22.5 sym_fk=47 sym_rd=4
+sc=agree k=100 t=1 stock=19.9 stock_fk=53 old=21.8 old_fk=21 old_rd=23 sym=19.6 sym_fk=59 sym_rd=4
+sc=agree k=200 t=0 stock=33.1 stock_fk=185 old=24.4 old_fk=80 old_rd=60 sym=20.5 sym_fk=95 sym_rd=4
+sc=agree k=200 t=1 stock=33.4 stock_fk=183 old=18.6 old_fk=78 old_rd=56 sym=22.0 sym_fk=94 sym_rd=4
+sc=nearfix k=100 t=0 stock=25.6 stock_fk=95 old=21.9 old_fk=42 old_rd=19 sym=22.0 sym_fk=65 sym_rd=7
+sc=nearfix k=100 t=1 stock=141.8 stock_fk=90 old=19.6 old_fk=52 old_rd=23 sym=20.9 sym_fk=58 sym_rd=6
+sc=nearfix k=200 t=0 stock=24.4 stock_fk=192 old=23.4 old_fk=71 old_rd=27 sym=22.0 sym_fk=99 sym_rd=17
+sc=nearfix k=200 t=1 stock=23.3 stock_fk=198 old=23.6 old_fk=120 old_rd=31 sym=22.2 sym_fk=136 sym_rd=1
+
+MEDIAN ATE (m) per scenario/k   [fakes kept / real dropped, medians]
+scenario   k   stock   old    sym   | stock_fk old_fk sym_fk | old_rd sym_rd
+agree     100   26.9   22.1   21.1  |     56     23     53 |    28     4
+agree     200   33.2   21.5   21.3  |    184     79     94 |    58     4
+nearfix   100   83.7   20.7   21.4  |     92     47     62 |    21     6
+nearfix   200   23.9   23.5   22.1  |    195     96    118 |    29     9

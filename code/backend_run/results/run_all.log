@@ -1,0 +1,3 @@
+nohup: ignoring input
+mode=quick  trials: phase1b/2=4 phase4=3 phase4c=3 phase3 fake scenarios=1
+[02:10:05] done. Run ./summarize.sh

@@ -1,0 +1,77 @@
+{
+ "backend": "cslam TEASER++ (stock)",
+ "rows": [
+  {
+   "voxel": 0.5,
+   "payload": "float32",
+   "bytes_per_cloud": 70925.7,
+   "valid_true": 0.525,
+   "agree_with_stock": 1.0,
+   "false_accept": NaN,
+   "sec_per_registration": 0.12417723934977402,
+   "verification_MB": 12.5538489,
+   "total_MB_desc4800": 25.3794489,
+   "total_MB_desc300": 13.3554489
+  },
+  {
+   "voxel": 0.5,
+   "payload": "quantised+zlib",
+   "bytes_per_cloud": 16620.075,
+   "valid_true": 0.15,
+   "agree_with_stock": 0.2857142857142857,
+   "false_accept": NaN,
+   "sec_per_registration": 0.11754840185021749,
+   "verification_MB": 2.941753275,
+   "total_MB_desc4800": 15.767353275,
+   "total_MB_desc300": 3.743353275
+  },
+  {
+   "voxel": 0.75,
+   "payload": "quantised+zlib",
+   "bytes_per_cloud": 13233.6,
+   "valid_true": 0.2,
+   "agree_with_stock": 0.38095238095238093,
+   "false_accept": NaN,
+   "sec_per_registration": 0.08765444759992533,
+   "verification_MB": 2.3423472000000003,
+   "total_MB_desc4800": 15.167947199999999,
+   "total_MB_desc300": 3.1439472000000004
+  },
+  {
+   "voxel": 1.0,
+   "payload": "quantised+zlib",
+   "bytes_per_cloud": 10878.325,
+   "valid_true": 0.275,
+   "agree_with_stock": 0.47619047619047616,
+   "false_accept": NaN,
+   "sec_per_registration": 0.07051524122534829,
+   "verification_MB": 1.925463525,
+   "total_MB_desc4800": 14.751063525000001,
+   "total_MB_desc300": 2.727063525
+  },
+  {
+   "voxel": 1.5,
+   "payload": "quantised+zlib",
+   "bytes_per_cloud": 7934.425,
+   "valid_true": 0.275,
+   "agree_with_stock": 0.42857142857142855,
+   "false_accept": NaN,
+   "sec_per_registration": 0.047574229549900336,
+   "verification_MB": 1.4043932250000002,
+   "total_MB_desc4800": 14.229993225,
+   "total_MB_desc300": 2.2059932250000003
+  },
+  {
+   "voxel": 2.0,
+   "payload": "quantised+zlib",
+   "bytes_per_cloud": 6088.25,
+   "valid_true": 0.25,
+   "agree_with_stock": 0.38095238095238093,
+   "false_accept": NaN,
+   "sec_per_registration": 0.03499904142490777,
+   "verification_MB": 1.07762025,
+   "total_MB_desc4800": 13.90322025,
+   "total_MB_desc300": 1.87922025
+  }
+ ]
+}

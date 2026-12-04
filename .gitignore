@@ -1,0 +1,12 @@
+*.bag
+*.db3
+*.mcap
+*.ply
+*.pcd
+*.pth
+*.zip
+__pycache__/
+build/
+install/
+log/
+datasets/

@@ -1,0 +1,7 @@
+/usr/lib/python3/dist-packages/scipy/__init__.py:146: UserWarning: A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+robots [0, 1, 2] keyframes {0: 771, 1: 793, 2: 1269}
+quantiser range 0..18.94 (99.9th percentile of non-empty cells)
+similarity self-test, max difference to sc_fast: 5.55e-17
+query rows 5666, with a true match in the bank 1041 (radius 5 m)
+rk32         ring key only        bytes/kf     80  top1 0.893  R@P.90 0.353

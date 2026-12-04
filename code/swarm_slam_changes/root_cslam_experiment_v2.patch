@@ -1,0 +1,58 @@
+diff -ruN a/src/back_end/decentralized_pgo.cpp b/src/back_end/decentralized_pgo.cpp
+--- a/src/back_end/decentralized_pgo.cpp	2026-12-01 23:07:28.457249650 +0000
++++ b/src/back_end/decentralized_pgo.cpp	2026-12-01 23:07:28.458854680 +0000
+@@ -325,25 +325,37 @@
+                                 std::max(msg->robot0_id, msg->robot1_id)}]
+         .push_back(factor);
+ 
+-    // EXPERIMENTAL: inject a wrong closure (same measurement, other keyframe of robot 1, 30-300 keyframes away)
+-    if (exp_inject_remaining_ > 0)
++    // EXPERIMENTAL: inject a wrong closure. Only for closures that involve this robot (robot 0), and the wrong
++    // end is moved to one of this robot's OWN keyframes 30-300 away, so the keyframe is guaranteed to exist
++    // and the closure stays between two robots that are in this robot's merged graph.
++    bool involves_me = (msg->robot0_id == robot_id_ || msg->robot1_id == robot_id_);
++    if (exp_inject_remaining_ > 0 && involves_me)
+     {
++      bool me_first = (msg->robot0_id == robot_id_);
++      int orig = me_first ? (int)msg->robot0_keyframe_id : (int)msg->robot1_keyframe_id;
++      int n_own = (int)odometry_pose_estimates_->size();
+       std::uniform_int_distribution<int> off(30, 300), sgn(0, 1);
+-      int j = (int)msg->robot1_keyframe_id + (sgn(exp_rng_) ? 1 : -1) * off(exp_rng_);
+-      if (j < 0)
+-        j = (int)msg->robot1_keyframe_id + off(exp_rng_);
+-      gtsam::LabeledSymbol wrong_to(GRAPH_LABEL, robot1_c, (unsigned int)j);
+-      gtsam::BetweenFactor<gtsam::Pose3> wrong(symbol_from, wrong_to, measurement,
+-                                               default_noise_model_);
+-      inter_robot_loop_closures_[{std::min(msg->robot0_id, msg->robot1_id),
+-                                  std::max(msg->robot0_id, msg->robot1_id)}]
+-          .push_back(wrong);
+-      exp_injected_.insert({symbol_from.key(), wrong_to.key()});
+-      exp_inject_remaining_--;
+-      exp_injected_total_++;
+-      RCLCPP_WARN(node_->get_logger(), "[EXP] injected wrong closure %d (%d,%d)->(%d,%d)",
+-                  exp_injected_total_, (int)msg->robot0_keyframe_id, (int)msg->robot0_id,
+-                  j, (int)msg->robot1_id);
++      int d = off(exp_rng_) * (sgn(exp_rng_) ? 1 : -1);
++      int j = orig + d;
++      if (j < 0 || j >= n_own)
++        j = orig - d;
++      if (j >= 0 && j < n_own)
++      {
++        gtsam::LabeledSymbol wrong_from = me_first ? gtsam::LabeledSymbol(GRAPH_LABEL, robot0_c, (unsigned int)j) : symbol_from;
++        gtsam::LabeledSymbol wrong_to = me_first ? symbol_to : gtsam::LabeledSymbol(GRAPH_LABEL, robot1_c, (unsigned int)j);
++        gtsam::BetweenFactor<gtsam::Pose3> wrong(wrong_from, wrong_to, measurement,
++                                                 default_noise_model_);
++        inter_robot_loop_closures_[{std::min(msg->robot0_id, msg->robot1_id),
++                                    std::max(msg->robot0_id, msg->robot1_id)}]
++            .push_back(wrong);
++        exp_injected_.insert({wrong_from.key(), wrong_to.key()});
++        exp_inject_remaining_--;
++        exp_injected_total_++;
++        RCLCPP_WARN(node_->get_logger(),
++                    "[EXP] injected wrong closure %d: real (%d,%d)->(%d,%d), wrong end moved to own keyframe %d (of %d)",
++                    exp_injected_total_, (int)msg->robot0_keyframe_id, (int)msg->robot0_id,
++                    (int)msg->robot1_keyframe_id, (int)msg->robot1_id, j, n_own);
++      }
+     }
+     if (msg->robot0_id == robot_id_)
+     {
