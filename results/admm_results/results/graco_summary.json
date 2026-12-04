@@ -2,9 +2,9 @@
  "name": "graco",
  "rho": 10.0,
  "iters": 800,
- "cost_init": 9874215.294157578,
- "cost_central": 1034.4045605689275,
- "cost_admm": 4136.6211835340755,
- "rmse_vs_central": 40.45256493138723,
+ "cost_init": 9874215.379450275,
+ "cost_central": 1034.4548608130733,
+ "cost_admm": 2416.965297240825,
+ "rmse_vs_central": 40.265128536290426,
  "bytes": 2841600
 }

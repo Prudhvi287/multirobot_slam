@@ -1,4 +1,4 @@
-import sys, json; sys.path.insert(0,'/home/claude/admm')
+import sys, json; sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from admm import *
 name, snap, rho, n = sys.argv[1], sys.argv[2], float(sys.argv[3]), int(sys.argv[4])
 import glob; snap = glob.glob(snap)[0]
@@ -14,4 +14,4 @@ for tag,damp in [('penalty',0.0),('admm_damp0.1',0.1)]:
     # iterations to reach 5% of central cost
     out[tag]['it_5pct'] = next((q['it'] for q in h if q['cost'] <= 1.05*cc), None)
     print(tag, 'final', round(h[-1]['cost'],2), 'dpose', round(h[-1]['dpose'],3), 'it5%', out[tag]['it_5pct'], flush=True)
-json.dump(out, open(f'/home/claude/admm/out_{name}.json','w'))
+json.dump(out, open(f'out_{name}.json','w'))

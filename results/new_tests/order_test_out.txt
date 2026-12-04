@@ -1,0 +1,20 @@
+snapshot /media/prudhvi/Skyeris/mr-slam-repo/code/backend_run/data/graco: 39 inter-robot closures, eps 20.0
+Part A: 57 of 363 closure pairs change verdict when the order is swapped
+order  0  no filter 20.5 m (39)  original 19.3 m (kept 30)  symmetric 19.3 m (kept 32)
+order  1  no filter 20.5 m (39)  original 43.9 m (kept 28)  symmetric 19.3 m (kept 32)
+order  2  no filter 20.5 m (39)  original 44.0 m (kept 28)  symmetric 19.3 m (kept 32)
+order  3  no filter 20.5 m (39)  original 43.9 m (kept 28)  symmetric 19.3 m (kept 32)
+order  4  no filter 20.5 m (39)  original 19.3 m (kept 29)  symmetric 19.3 m (kept 32)
+order  5  no filter 20.5 m (39)  original 19.7 m (kept 29)  symmetric 19.2 m (kept 32)
+order  6  no filter 20.5 m (39)  original 44.0 m (kept 28)  symmetric 19.3 m (kept 32)
+order  7  no filter 20.5 m (39)  original 19.4 m (kept 29)  symmetric 19.2 m (kept 32)
+order  8  no filter 20.5 m (39)  original 19.3 m (kept 29)  symmetric 19.3 m (kept 32)
+order  9  no filter 20.5 m (39)  original 43.9 m (kept 28)  symmetric 19.3 m (kept 32)
+order 10  no filter 20.5 m (39)  original 44.0 m (kept 28)  symmetric 19.3 m (kept 32)
+order 11  no filter 20.5 m (39)  original 43.9 m (kept 28)  symmetric 19.3 m (kept 32)
+
+Summary over 12 orderings (joint ATE, m)
+no filter         median 20.5  min 20.5  max 20.5  distinct values 1  closures kept (median) 39
+original filter   median 43.9  min 19.3  max 44.0  distinct values 5  closures kept (median) 28
+symmetric filter  median 19.3  min 19.2  max 19.3  distinct values 2  closures kept (median) 32
+orderings where the original filter is worse than no filter by more than 5 m: 7 of 12

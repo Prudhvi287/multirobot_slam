@@ -4,7 +4,7 @@ j's pose and the consensus constraint c_b = x_b is enforced with scaled-dual ADM
 tangent-space priors. Only the separator poses (c_b, x_b+dual) cross the network: 2*48 B per separator pose per iter."""
 import sys, time
 import numpy as np, gtsam
-sys.path.insert(0, '/home/claude/admm')
+sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 import common as C
 SIG = np.array([0.01]*3 + [0.1]*3)
 def P(v): return gtsam.Pose3(gtsam.Rot3.Quaternion(v[6], v[3], v[4], v[5]), np.array(v[:3]))

@@ -20,7 +20,14 @@ def _orient(ds, c):
     a, b, z = c
     return (a, b, z) if ds.own[a] < ds.own[b] else (b, a, z.inverse())
 
-def pcm_filter(ds, closures, eps):
+def _resid(ds, c1, c2):
+    _, a1, b1, z1 = c1; _, a2, b2, z2 = c2
+    inner_a = ds.init[a2].between(ds.init[a1]); inner_b = ds.init[b1].between(ds.init[b2])
+    return float(np.linalg.norm(gtsam.Pose3.Logmap(inner_a.compose(z1).compose(inner_b).compose(z2.inverse()))))
+
+def pcm_filter(ds, closures, eps, sym=False):
+    """sym=False: residual of the pair in list order (the original DiSCo-style test, order dependent; used by phases 1-4).
+    sym=True: a pair is consistent if the smaller of the two residuals (both orders) is below eps (order independent)."""
     keep = np.zeros(len(closures), bool); groups = {}
     for idx, c in enumerate(closures):
         a, b, z = _orient(ds, c); groups.setdefault((ds.own[a], ds.own[b]), []).append((idx, a, b, z))
@@ -28,9 +35,8 @@ def pcm_filter(ds, closures, eps):
         G = nx.Graph(); G.add_nodes_from(range(len(g)))
         for i in range(len(g)):
             for j in range(i + 1, len(g)):
-                _, a1, b1, z1 = g[i]; _, a2, b2, z2 = g[j]
-                inner_a = ds.init[a2].between(ds.init[a1]); inner_b = ds.init[b1].between(ds.init[b2])
-                r = np.linalg.norm(gtsam.Pose3.Logmap(inner_a.compose(z1).compose(inner_b).compose(z2.inverse())))
+                r = _resid(ds, g[i], g[j])
+                if sym: r = min(r, _resid(ds, g[j], g[i]))
                 if r < eps: G.add_edge(i, j)
         best = max(nx.find_cliques(G), key=len)
         for i in best: keep[g[i][0]] = True

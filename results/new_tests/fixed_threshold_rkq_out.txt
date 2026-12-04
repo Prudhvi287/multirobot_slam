@@ -1,0 +1,22 @@
+/usr/lib/python3/dist-packages/scipy/__init__.py:146: UserWarning: A NumPy version >=1.17.3 and <1.25.0 is required for this version of SciPy (detected version 1.26.4
+  warnings.warn(f"A NumPy version >={np_minversion} and <{np_maxversion}"
+robots [0, 1, 2] rows 5666 queries with a true match 1220
+  32-bit similarities done (17 s)
+   2-bit similarities done (17 s)
+
+Part 1: threshold 0.80, ring-key top-10
+  float32  candidates  713  true  713  precision 1.000  recall 0.584
+  2bit     candidates  402  true  402  precision 1.000  recall 0.330
+
+Part 2: 2-bit threshold that matches the float32 candidate count (fitted on the same data)
+  threshold 0.761  candidates 713  true 713  precision 1.000  recall 0.584  share of float32 candidates also selected 93%
+
+Part 3: float32, threshold 0.80
+  top-1   candidates  478  true  478  precision 1.000  recall 0.392
+  top-2   candidates  585  true  585  precision 1.000  recall 0.480
+  top-5   candidates  680  true  680  precision 1.000  recall 0.557
+  top-10  candidates  713  true  713  precision 1.000  recall 0.584
+  top-20  candidates  726  true  726  precision 1.000  recall 0.595
+  top-50  candidates  726  true  726  precision 1.000  recall 0.595
+
+wrote fixed_threshold_rkq/fixed_threshold.json

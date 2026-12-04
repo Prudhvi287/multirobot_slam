@@ -1,4 +1,4 @@
-import sys,glob,json,csv; sys.path.insert(0,'/home/claude/admm')
+import sys,glob,json,csv; sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from admm import *
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 name,snap,rho,n=sys.argv[1],glob.glob(sys.argv[2])[0],float(sys.argv[3]),int(sys.argv[4])

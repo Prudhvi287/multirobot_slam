@@ -2,9 +2,9 @@
  "name": "kitti",
  "rho": 1.0,
  "iters": 60,
- "cost_init": 2605.9583486497286,
- "cost_central": 24.439198297589346,
- "cost_admm": 25.43563631906758,
- "rmse_vs_central": 4.000582437449595,
+ "cost_init": 2605.9584603156127,
+ "cost_central": 24.439226298819058,
+ "cost_admm": 25.4351789393116,
+ "rmse_vs_central": 4.004555688515765,
  "bytes": 23040
 }

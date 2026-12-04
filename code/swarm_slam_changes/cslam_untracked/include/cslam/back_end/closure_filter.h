@@ -9,6 +9,7 @@
 #include <gtsam/nonlinear/Values.h>
 #include <gtsam/slam/BetweenFactor.h>
 
+#include <algorithm>
 #include <map>
 #include <utility>
 #include <vector>
@@ -58,7 +59,14 @@ inline std::vector<bool> pcm_keep(
         double r = gtsam::Pose3::Logmap(
                        inner_a.compose(g[i].z).compose(inner_b).compose(g[j].z.inverse()))
                        .norm();
-        if (r < eps)
+        // symmetric rule: the residual changes when the two closures are swapped, so evaluate both orders
+        // and call the pair consistent if the smaller residual is under eps (removes the arrival-order dependence)
+        gtsam::Pose3 inner_a2 = est.at<gtsam::Pose3>(g[i].a).between(est.at<gtsam::Pose3>(g[j].a));
+        gtsam::Pose3 inner_b2 = est.at<gtsam::Pose3>(g[j].b).between(est.at<gtsam::Pose3>(g[i].b));
+        double r2 = gtsam::Pose3::Logmap(
+                        inner_a2.compose(g[j].z).compose(inner_b2).compose(g[i].z.inverse()))
+                        .norm();
+        if (std::min(r, r2) < eps)
           adj[i][j] = adj[j][i] = 1;
       }
     std::vector<int> best = max_clique(adj);

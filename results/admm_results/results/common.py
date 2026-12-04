@@ -1,12 +1,5 @@
 import csv, glob, os, json
 import numpy as np
-R = '/tmp/claude-0/-home-claude/3bef416b-333c-53a7-897b-f99c151cb4b3/scratchpad/res/x/results/results'
-RUN3 = R + '/05-11-2026_19-46-36_experiment_robot_0'
-SNAP3 = RUN3 + '/05-11-2026_19-59-28'
-RUN2 = R + '/05-11-2026_17-44-37_experiment_robot_0'
-SNAP2 = RUN2 + '/05-11-2026_18-10-58'
-OUT = '/tmp/claude-0/-home-claude/3bef416b-333c-53a7-897b-f99c151cb4b3/scratchpad/rep/out'
-os.makedirs(OUT, exist_ok=True)
 LOW = (1 << 48) - 1
 COL = {0: '#d62728', 1: '#2ca02c', 2: '#1f77b4'}
 NAME = {0: 'r0 (ground-01)', 1: 'r1 (ground-04)', 2: 'r2 (ground-05)'}

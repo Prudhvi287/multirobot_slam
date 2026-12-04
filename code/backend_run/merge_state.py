@@ -7,6 +7,7 @@ Policies at every arrival:
             only the kept closures of Strong pairs are used; merged when the Strong pairs link all robots   (K = 2, 3, 4)
 Per trial and policy: progress when first merged, real closures available by then, joint ATE (vs GPS) at that moment,
 and the fraction of later arrivals whose merged map has ATE above 30 m / 50 m ("bad merged state served").
+Env:    MS_EPS (PCM threshold, default 20), MS_SYM=1 (symmetric residual), MS_OUT (output json)
 Usage:  python3 merge_state.py 30 0,5,10,20        (trials per setting, list of wrong-closure counts)   -> results/merge_state_results.json
         python3 merge_state.py --summary           (prints the table from the json)
 """
@@ -14,7 +15,8 @@ import sys, os, json, random, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import numpy as np
 KS = [2, 3, 4]; THR = (30.0, 50.0)
-OUTJ = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'results', 'merge_state_results.json')
+EPS = float(os.environ.get('MS_EPS', 20)); SYM = os.environ.get('MS_SYM', '0') == '1'   # filter threshold and symmetric residual (default: as in the original runs)
+OUTJ = os.environ.get('MS_OUT') or os.path.join(os.path.dirname(os.path.abspath(__file__)), 'results', 'merge_state_results.json')
 
 def summary():
     R = json.load(open(OUTJ))
@@ -61,7 +63,7 @@ if __name__ == '__main__':
             if linked(arr):
                 pol['naive']['ate'].append(ds.joint_ate(start_stage1(ds, arr, robust=True))[0])
                 if pol['naive']['first'] is None: pol['naive']['first'] = i
-            keep = pcm_filter(ds, arr, 20); cnt = {}
+            keep = pcm_filter(ds, arr, EPS, sym=SYM); cnt = {}
             for c, kp in zip(arr, keep):
                 if kp: cnt[pair(c)] = cnt.get(pair(c), 0) + 1
             for K in KS:

@@ -1,0 +1,414 @@
+=== symmetric filter, threshold 5 ===
+k 0 trial 1 / 30 1 s
+k 0 trial 2 / 30 3 s
+k 0 trial 3 / 30 4 s
+k 0 trial 4 / 30 5 s
+k 0 trial 5 / 30 7 s
+k 0 trial 6 / 30 8 s
+k 0 trial 7 / 30 10 s
+k 0 trial 8 / 30 11 s
+k 0 trial 9 / 30 12 s
+k 0 trial 10 / 30 14 s
+k 0 trial 11 / 30 15 s
+k 0 trial 12 / 30 17 s
+k 0 trial 13 / 30 18 s
+k 0 trial 14 / 30 19 s
+k 0 trial 15 / 30 21 s
+k 0 trial 16 / 30 22 s
+k 0 trial 17 / 30 23 s
+k 0 trial 18 / 30 25 s
+k 0 trial 19 / 30 26 s
+k 0 trial 20 / 30 28 s
+k 0 trial 21 / 30 29 s
+k 0 trial 22 / 30 30 s
+k 0 trial 23 / 30 32 s
+k 0 trial 24 / 30 33 s
+k 0 trial 25 / 30 34 s
+k 0 trial 26 / 30 35 s
+k 0 trial 27 / 30 37 s
+k 0 trial 28 / 30 38 s
+k 0 trial 29 / 30 39 s
+k 0 trial 30 / 30 41 s
+k 5 trial 1 / 30 43 s
+k 5 trial 2 / 30 44 s
+k 5 trial 3 / 30 45 s
+k 5 trial 4 / 30 47 s
+k 5 trial 5 / 30 48 s
+k 5 trial 6 / 30 49 s
+k 5 trial 7 / 30 51 s
+k 5 trial 8 / 30 53 s
+k 5 trial 9 / 30 55 s
+k 5 trial 10 / 30 56 s
+k 5 trial 11 / 30 58 s
+k 5 trial 12 / 30 59 s
+k 5 trial 13 / 30 61 s
+k 5 trial 14 / 30 63 s
+k 5 trial 15 / 30 64 s
+k 5 trial 16 / 30 65 s
+k 5 trial 17 / 30 67 s
+k 5 trial 18 / 30 69 s
+k 5 trial 19 / 30 70 s
+k 5 trial 20 / 30 72 s
+k 5 trial 21 / 30 73 s
+k 5 trial 22 / 30 75 s
+k 5 trial 23 / 30 77 s
+k 5 trial 24 / 30 78 s
+k 5 trial 25 / 30 80 s
+k 5 trial 26 / 30 82 s
+k 5 trial 27 / 30 83 s
+k 5 trial 28 / 30 84 s
+k 5 trial 29 / 30 85 s
+k 5 trial 30 / 30 87 s
+k 10 trial 1 / 30 89 s
+k 10 trial 2 / 30 90 s
+k 10 trial 3 / 30 92 s
+k 10 trial 4 / 30 93 s
+k 10 trial 5 / 30 95 s
+k 10 trial 6 / 30 96 s
+k 10 trial 7 / 30 98 s
+k 10 trial 8 / 30 100 s
+k 10 trial 9 / 30 102 s
+k 10 trial 10 / 30 103 s
+k 10 trial 11 / 30 105 s
+k 10 trial 12 / 30 107 s
+k 10 trial 13 / 30 109 s
+k 10 trial 14 / 30 111 s
+k 10 trial 15 / 30 112 s
+k 10 trial 16 / 30 114 s
+k 10 trial 17 / 30 116 s
+k 10 trial 18 / 30 118 s
+k 10 trial 19 / 30 119 s
+k 10 trial 20 / 30 121 s
+k 10 trial 21 / 30 123 s
+k 10 trial 22 / 30 124 s
+k 10 trial 23 / 30 126 s
+k 10 trial 24 / 30 127 s
+k 10 trial 25 / 30 129 s
+k 10 trial 26 / 30 131 s
+k 10 trial 27 / 30 132 s
+k 10 trial 28 / 30 134 s
+k 10 trial 29 / 30 135 s
+k 10 trial 30 / 30 137 s
+k 20 trial 1 / 30 139 s
+k 20 trial 2 / 30 140 s
+k 20 trial 3 / 30 142 s
+k 20 trial 4 / 30 144 s
+k 20 trial 5 / 30 145 s
+k 20 trial 6 / 30 147 s
+k 20 trial 7 / 30 149 s
+k 20 trial 8 / 30 151 s
+k 20 trial 9 / 30 153 s
+k 20 trial 10 / 30 155 s
+k 20 trial 11 / 30 157 s
+k 20 trial 12 / 30 160 s
+k 20 trial 13 / 30 161 s
+k 20 trial 14 / 30 163 s
+k 20 trial 15 / 30 165 s
+k 20 trial 16 / 30 167 s
+k 20 trial 17 / 30 169 s
+k 20 trial 18 / 30 172 s
+k 20 trial 19 / 30 173 s
+k 20 trial 20 / 30 175 s
+k 20 trial 21 / 30 177 s
+k 20 trial 22 / 30 179 s
+k 20 trial 23 / 30 181 s
+k 20 trial 24 / 30 183 s
+k 20 trial 25 / 30 185 s
+k 20 trial 26 / 30 187 s
+k 20 trial 27 / 30 189 s
+k 20 trial 28 / 30 191 s
+k 20 trial 29 / 30 193 s
+k 20 trial 30 / 30 194 s
+k    policy    merged  progress   n_real bad@first30 bad@first50  bad_frac30 finalATE
+0    naive      30/30      0.92     22.0        0.00        0.00       0.000     16.8
+0    gated2     30/30      0.93     23.0        0.00        0.00       0.000     22.3
+0    gated3     30/30      0.93     24.0        0.00        0.00       0.000     22.3
+0    gated4     30/30      0.94     26.0        0.00        0.00       0.000     22.3
+5    naive      30/30      0.87     17.0        0.93        0.73       0.273     18.6
+5    gated2     30/30      0.93     23.0        0.07        0.07       0.020     22.3
+5    gated3     30/30      0.93     24.0        0.00        0.00       0.000     22.3
+5    gated4     30/30      0.94     26.0        0.00        0.00       0.000     22.3
+10   naive      30/30      0.86     13.0        0.97        0.67       0.354     21.3
+10   gated2     30/30      0.93     23.0        0.27        0.20       0.076     22.3
+10   gated3     30/30      0.93     24.0        0.00        0.00       0.000     22.3
+10   gated4     30/30      0.94     26.0        0.00        0.00       0.000     22.3
+20   naive      30/30      0.86     12.0        1.00        0.73       0.457     21.9
+20   gated2     30/30      0.92     21.5        0.53        0.43       0.185     22.3
+20   gated3     30/30      0.93     24.0        0.00        0.00       0.000     22.3
+20   gated4     30/30      0.94     26.0        0.00        0.00       0.000     22.3
+=== symmetric filter, threshold 20 ===
+k 0 trial 1 / 30 2 s
+k 0 trial 2 / 30 3 s
+k 0 trial 3 / 30 5 s
+k 0 trial 4 / 30 6 s
+k 0 trial 5 / 30 8 s
+k 0 trial 6 / 30 9 s
+k 0 trial 7 / 30 11 s
+k 0 trial 8 / 30 13 s
+k 0 trial 9 / 30 14 s
+k 0 trial 10 / 30 16 s
+k 0 trial 11 / 30 17 s
+k 0 trial 12 / 30 19 s
+k 0 trial 13 / 30 20 s
+k 0 trial 14 / 30 22 s
+k 0 trial 15 / 30 24 s
+k 0 trial 16 / 30 25 s
+k 0 trial 17 / 30 27 s
+k 0 trial 18 / 30 28 s
+k 0 trial 19 / 30 30 s
+k 0 trial 20 / 30 32 s
+k 0 trial 21 / 30 33 s
+k 0 trial 22 / 30 35 s
+k 0 trial 23 / 30 36 s
+k 0 trial 24 / 30 38 s
+k 0 trial 25 / 30 39 s
+k 0 trial 26 / 30 41 s
+k 0 trial 27 / 30 43 s
+k 0 trial 28 / 30 44 s
+k 0 trial 29 / 30 46 s
+k 0 trial 30 / 30 48 s
+k 5 trial 1 / 30 50 s
+k 5 trial 2 / 30 52 s
+k 5 trial 3 / 30 54 s
+k 5 trial 4 / 30 55 s
+k 5 trial 5 / 30 57 s
+k 5 trial 6 / 30 59 s
+k 5 trial 7 / 30 61 s
+k 5 trial 8 / 30 63 s
+k 5 trial 9 / 30 65 s
+k 5 trial 10 / 30 67 s
+k 5 trial 11 / 30 69 s
+k 5 trial 12 / 30 71 s
+k 5 trial 13 / 30 73 s
+k 5 trial 14 / 30 75 s
+k 5 trial 15 / 30 77 s
+k 5 trial 16 / 30 79 s
+k 5 trial 17 / 30 81 s
+k 5 trial 18 / 30 83 s
+k 5 trial 19 / 30 85 s
+k 5 trial 20 / 30 86 s
+k 5 trial 21 / 30 88 s
+k 5 trial 22 / 30 90 s
+k 5 trial 23 / 30 92 s
+k 5 trial 24 / 30 94 s
+k 5 trial 25 / 30 96 s
+k 5 trial 26 / 30 98 s
+k 5 trial 27 / 30 100 s
+k 5 trial 28 / 30 101 s
+k 5 trial 29 / 30 103 s
+k 5 trial 30 / 30 105 s
+k 10 trial 1 / 30 107 s
+k 10 trial 2 / 30 109 s
+k 10 trial 3 / 30 111 s
+k 10 trial 4 / 30 113 s
+k 10 trial 5 / 30 115 s
+k 10 trial 6 / 30 117 s
+k 10 trial 7 / 30 119 s
+k 10 trial 8 / 30 121 s
+k 10 trial 9 / 30 123 s
+k 10 trial 10 / 30 125 s
+k 10 trial 11 / 30 127 s
+k 10 trial 12 / 30 130 s
+k 10 trial 13 / 30 132 s
+k 10 trial 14 / 30 134 s
+k 10 trial 15 / 30 136 s
+k 10 trial 16 / 30 138 s
+k 10 trial 17 / 30 140 s
+k 10 trial 18 / 30 142 s
+k 10 trial 19 / 30 144 s
+k 10 trial 20 / 30 146 s
+k 10 trial 21 / 30 148 s
+k 10 trial 22 / 30 150 s
+k 10 trial 23 / 30 152 s
+k 10 trial 24 / 30 154 s
+k 10 trial 25 / 30 156 s
+k 10 trial 26 / 30 159 s
+k 10 trial 27 / 30 161 s
+k 10 trial 28 / 30 163 s
+k 10 trial 29 / 30 164 s
+k 10 trial 30 / 30 166 s
+k 20 trial 1 / 30 169 s
+k 20 trial 2 / 30 171 s
+k 20 trial 3 / 30 174 s
+k 20 trial 4 / 30 176 s
+k 20 trial 5 / 30 178 s
+k 20 trial 6 / 30 181 s
+k 20 trial 7 / 30 184 s
+k 20 trial 8 / 30 186 s
+k 20 trial 9 / 30 189 s
+k 20 trial 10 / 30 191 s
+k 20 trial 11 / 30 194 s
+k 20 trial 12 / 30 197 s
+k 20 trial 13 / 30 199 s
+k 20 trial 14 / 30 202 s
+k 20 trial 15 / 30 204 s
+k 20 trial 16 / 30 207 s
+k 20 trial 17 / 30 209 s
+k 20 trial 18 / 30 212 s
+k 20 trial 19 / 30 214 s
+k 20 trial 20 / 30 217 s
+k 20 trial 21 / 30 219 s
+k 20 trial 22 / 30 222 s
+k 20 trial 23 / 30 225 s
+k 20 trial 24 / 30 228 s
+k 20 trial 25 / 30 230 s
+k 20 trial 26 / 30 233 s
+k 20 trial 27 / 30 235 s
+k 20 trial 28 / 30 238 s
+k 20 trial 29 / 30 240 s
+k 20 trial 30 / 30 242 s
+k    policy    merged  progress   n_real bad@first30 bad@first50  bad_frac30 finalATE
+0    naive      30/30      0.92     22.0        0.00        0.00       0.000     16.8
+0    gated2     30/30      0.93     23.0        0.00        0.00       0.000     21.4
+0    gated3     30/30      0.93     24.0        0.00        0.00       0.000     21.4
+0    gated4     30/30      0.93     25.0        0.00        0.00       0.000     21.4
+5    naive      30/30      0.87     17.0        0.93        0.73       0.273     18.6
+5    gated2     30/30      0.93     23.0        0.27        0.23       0.065     21.4
+5    gated3     30/30      0.93     24.0        0.07        0.03       0.017     21.4
+5    gated4     30/30      0.93     25.0        0.00        0.00       0.000     21.4
+10   naive      30/30      0.86     13.0        0.97        0.67       0.354     21.3
+10   gated2     30/30      0.91     21.0        0.67        0.63       0.175     21.4
+10   gated3     30/30      0.93     24.0        0.13        0.10       0.038     21.4
+10   gated4     30/30      0.93     25.0        0.00        0.00       0.000     21.4
+20   naive      30/30      0.86     12.0        1.00        0.73       0.457     21.9
+20   gated2     30/30      0.87     20.5        0.93        0.77       0.340     21.4
+20   gated3     30/30      0.93     23.0        0.50        0.40       0.159     21.4
+20   gated4     30/30      0.93     25.0        0.10        0.10       0.030     21.4
+=== symmetric filter, threshold 100 ===
+k 0 trial 1 / 30 2 s
+k 0 trial 2 / 30 3 s
+k 0 trial 3 / 30 5 s
+k 0 trial 4 / 30 6 s
+k 0 trial 5 / 30 8 s
+k 0 trial 6 / 30 10 s
+k 0 trial 7 / 30 11 s
+k 0 trial 8 / 30 13 s
+k 0 trial 9 / 30 15 s
+k 0 trial 10 / 30 16 s
+k 0 trial 11 / 30 18 s
+k 0 trial 12 / 30 20 s
+k 0 trial 13 / 30 21 s
+k 0 trial 14 / 30 23 s
+k 0 trial 15 / 30 25 s
+k 0 trial 16 / 30 26 s
+k 0 trial 17 / 30 28 s
+k 0 trial 18 / 30 29 s
+k 0 trial 19 / 30 31 s
+k 0 trial 20 / 30 32 s
+k 0 trial 21 / 30 34 s
+k 0 trial 22 / 30 35 s
+k 0 trial 23 / 30 37 s
+k 0 trial 24 / 30 39 s
+k 0 trial 25 / 30 40 s
+k 0 trial 26 / 30 42 s
+k 0 trial 27 / 30 43 s
+k 0 trial 28 / 30 45 s
+k 0 trial 29 / 30 46 s
+k 0 trial 30 / 30 48 s
+k 5 trial 1 / 30 51 s
+k 5 trial 2 / 30 53 s
+k 5 trial 3 / 30 54 s
+k 5 trial 4 / 30 56 s
+k 5 trial 5 / 30 58 s
+k 5 trial 6 / 30 60 s
+k 5 trial 7 / 30 62 s
+k 5 trial 8 / 30 64 s
+k 5 trial 9 / 30 66 s
+k 5 trial 10 / 30 68 s
+k 5 trial 11 / 30 70 s
+k 5 trial 12 / 30 73 s
+k 5 trial 13 / 30 75 s
+k 5 trial 14 / 30 77 s
+k 5 trial 15 / 30 79 s
+k 5 trial 16 / 30 81 s
+k 5 trial 17 / 30 83 s
+k 5 trial 18 / 30 85 s
+k 5 trial 19 / 30 87 s
+k 5 trial 20 / 30 89 s
+k 5 trial 21 / 30 91 s
+k 5 trial 22 / 30 94 s
+k 5 trial 23 / 30 95 s
+k 5 trial 24 / 30 97 s
+k 5 trial 25 / 30 100 s
+k 5 trial 26 / 30 101 s
+k 5 trial 27 / 30 103 s
+k 5 trial 28 / 30 105 s
+k 5 trial 29 / 30 107 s
+k 5 trial 30 / 30 108 s
+k 10 trial 1 / 30 111 s
+k 10 trial 2 / 30 113 s
+k 10 trial 3 / 30 115 s
+k 10 trial 4 / 30 116 s
+k 10 trial 5 / 30 118 s
+k 10 trial 6 / 30 121 s
+k 10 trial 7 / 30 124 s
+k 10 trial 8 / 30 126 s
+k 10 trial 9 / 30 128 s
+k 10 trial 10 / 30 130 s
+k 10 trial 11 / 30 133 s
+k 10 trial 12 / 30 136 s
+k 10 trial 13 / 30 139 s
+k 10 trial 14 / 30 141 s
+k 10 trial 15 / 30 143 s
+k 10 trial 16 / 30 145 s
+k 10 trial 17 / 30 148 s
+k 10 trial 18 / 30 150 s
+k 10 trial 19 / 30 153 s
+k 10 trial 20 / 30 155 s
+k 10 trial 21 / 30 157 s
+k 10 trial 22 / 30 160 s
+k 10 trial 23 / 30 162 s
+k 10 trial 24 / 30 164 s
+k 10 trial 25 / 30 166 s
+k 10 trial 26 / 30 168 s
+k 10 trial 27 / 30 171 s
+k 10 trial 28 / 30 173 s
+k 10 trial 29 / 30 174 s
+k 10 trial 30 / 30 177 s
+k 20 trial 1 / 30 179 s
+k 20 trial 2 / 30 182 s
+k 20 trial 3 / 30 184 s
+k 20 trial 4 / 30 187 s
+k 20 trial 5 / 30 190 s
+k 20 trial 6 / 30 192 s
+k 20 trial 7 / 30 196 s
+k 20 trial 8 / 30 198 s
+k 20 trial 9 / 30 201 s
+k 20 trial 10 / 30 204 s
+k 20 trial 11 / 30 207 s
+k 20 trial 12 / 30 211 s
+k 20 trial 13 / 30 215 s
+k 20 trial 14 / 30 217 s
+k 20 trial 15 / 30 219 s
+k 20 trial 16 / 30 221 s
+k 20 trial 17 / 30 225 s
+k 20 trial 18 / 30 229 s
+k 20 trial 19 / 30 230 s
+k 20 trial 20 / 30 233 s
+k 20 trial 21 / 30 236 s
+k 20 trial 22 / 30 239 s
+k 20 trial 23 / 30 243 s
+k 20 trial 24 / 30 246 s
+k 20 trial 25 / 30 249 s
+k 20 trial 26 / 30 251 s
+k 20 trial 27 / 30 255 s
+k 20 trial 28 / 30 257 s
+k 20 trial 29 / 30 260 s
+k 20 trial 30 / 30 263 s
+k    policy    merged  progress   n_real bad@first30 bad@first50  bad_frac30 finalATE
+0    naive      30/30      0.92     22.0        0.00        0.00       0.000     16.8
+0    gated2     30/30      0.93     23.0        0.00        0.00       0.000     16.8
+0    gated3     30/30      0.93     24.0        0.00        0.00       0.000     16.8
+0    gated4     30/30      0.93     25.0        0.00        0.00       0.000     16.8
+5    naive      30/30      0.87     17.0        0.93        0.73       0.273     18.6
+5    gated2     30/30      0.91     21.0        0.63        0.47       0.125     16.8
+5    gated3     30/30      0.93     23.0        0.20        0.13       0.032     16.8
+5    gated4     30/30      0.93     24.0        0.03        0.03       0.006     16.8
+10   naive      30/30      0.86     13.0        0.97        0.67       0.354     21.3
+10   gated2     30/30      0.87     19.0        0.83        0.73       0.273     21.4
+10   gated3     30/30      0.91     21.0        0.73        0.67       0.176     21.4
+10   gated4     30/30      0.93     23.0        0.40        0.37       0.088     21.4
+20   naive      30/30      0.86     12.0        1.00        0.73       0.457     21.9
+20   gated2     30/30      0.87     17.0        1.00        0.77       0.432     21.4
+20   gated3     30/30      0.87     21.0        0.97        0.77       0.346     21.4
+20   gated4     30/30      0.90     21.0        0.87        0.70       0.270     21.4

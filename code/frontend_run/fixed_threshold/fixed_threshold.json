@@ -1,0 +1,74 @@
+{
+ "radius_m": 10.0,
+ "queries_with_true_match": 1220,
+ "stock_threshold": 0.8,
+ "stock_topk": 10,
+ "part1": {
+  "float32": {
+   "threshold": 0.8,
+   "candidates": 713,
+   "true_candidates": 713,
+   "precision": 1.0,
+   "recall": 0.5844262295081967
+  },
+  "2bit": {
+   "threshold": 0.8,
+   "candidates": 449,
+   "true_candidates": 449,
+   "precision": 1.0,
+   "recall": 0.3680327868852459
+  }
+ },
+ "part2": {
+  "threshold": 0.7666940178738086,
+  "candidates": 713,
+  "true_candidates": 713,
+  "precision": 1.0,
+  "recall": 0.5844262295081967,
+  "same_as_float32_candidates": 0.9551192145862553
+ },
+ "part3": {
+  "1": {
+   "threshold": 0.8,
+   "candidates": 478,
+   "true_candidates": 478,
+   "precision": 1.0,
+   "recall": 0.3918032786885246
+  },
+  "2": {
+   "threshold": 0.8,
+   "candidates": 585,
+   "true_candidates": 585,
+   "precision": 1.0,
+   "recall": 0.47950819672131145
+  },
+  "5": {
+   "threshold": 0.8,
+   "candidates": 680,
+   "true_candidates": 680,
+   "precision": 1.0,
+   "recall": 0.5573770491803278
+  },
+  "10": {
+   "threshold": 0.8,
+   "candidates": 713,
+   "true_candidates": 713,
+   "precision": 1.0,
+   "recall": 0.5844262295081967
+  },
+  "20": {
+   "threshold": 0.8,
+   "candidates": 726,
+   "true_candidates": 726,
+   "precision": 1.0,
+   "recall": 0.5950819672131148
+  },
+  "50": {
+   "threshold": 0.8,
+   "candidates": 726,
+   "true_candidates": 726,
+   "precision": 1.0,
+   "recall": 0.5950819672131148
+  }
+ }
+}
