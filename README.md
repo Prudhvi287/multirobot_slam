@@ -22,7 +22,6 @@ This README shows how to reproduce each result. The project report and the detai
 | `results/new_tests/` | Hard tests, solver comparison and equal-progress comparison (4 December 2026) |
 | `logs/` | Live-run logs, gzipped |
 | `docs/`, `documentation/`, `figures/` | Working notes, PDF reports, figures |
-| `wandb_upload.py` | Optional upload of saved results to Weights & Biases. No Weights & Biases logs exist. |
 | `run_admm.sh` | Re-runs the offline ADMM prototype on the bundled snapshots (section 4.1) |
 
 ## 2. Setup

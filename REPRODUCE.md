@@ -3,7 +3,7 @@
 Project: multi-robot mapping under a bandwidth budget (Swarm-SLAM, commit fccf887). Team: Manjunath D, Prudhvi T, Yash Mani Prakash.
 
 ## Environment
-Ubuntu 22.04, ROS 2 Humble, Python 3.10 with `gtsam`, `numpy`, `networkx`, `matplotlib`, `wandb`.
+Ubuntu 22.04, ROS 2 Humble, Python 3.10 with `gtsam`, `numpy`, `networkx`, `matplotlib`.
 Live runs need Swarm-SLAM (cslam) built with `code/swarm_slam_changes` and `code/live_test/cslam_experiment_v2.patch`.
 Kimera-RPGO (optional, for `rpgo_compare.py`) is built from github.com/MIT-SPARK/Kimera-RPGO with `code/rpgo/RpgoDriver.cpp` added to `examples/` and to its CMakeLists.
 
@@ -42,4 +42,3 @@ Apply `code/live_test/cslam_experiment_v2.patch` to cslam, rebuild, then use the
 `code/frontend_run/README.md` lists fusion, descriptor quantisation, cloud-size and registration scripts with their commands.
 
 ## Logs
-Optional: result tables, hard-test runs and figures can be published to Weights & Biases: `pip install wandb && wandb login && python3 wandb_upload.py`, from the repository root.
